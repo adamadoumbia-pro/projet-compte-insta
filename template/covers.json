@@ -1,5 +1,89 @@
 [
  {
+  "id": "A-j4-tout-savoir",
+  "pillar": "gaming",
+  "before": "GTA 6 dans 4 jours :",
+  "hl": "tout savoir",
+  "after": "",
+  "tease": "le point n°4 va te surprendre",
+  "screen": [
+   "gta6 — J-4",
+   "📅 19 novembre",
+   "🎮 PS5 · Xbox Series",
+   "💻 PC : plus tard",
+   "💾 ~212 Go · 💶 79,99 €"
+  ],
+  "pose": "neon",
+  "cta": "Abonne-toi pour le jour J"
+ },
+ {
+  "id": "B-lucia-jason",
+  "pillar": "gaming",
+  "before": "Qui sont",
+  "hl": "Lucia et Jason ?",
+  "after": "",
+  "tease": "le passé de Lucia…",
+  "screen": [
+   "personnages.txt",
+   "LUCIA · Liberty City",
+   "        · passé en prison",
+   "JASON · ancien militaire",
+   "→ team Lucia ou team Jason ?"
+  ],
+  "pose": "bras-croises",
+  "cta": "Team Lucia ou Jason ?"
+ },
+ {
+  "id": "C-standard-ultimate",
+  "pillar": "gaming",
+  "before": "Standard ou Ultimate :",
+  "hl": "laquelle acheter ?",
+  "after": "",
+  "tease": "ne te fais pas avoir",
+  "screen": [
+   "comparatif.txt",
+   "STANDARD   79,99 €  le jeu",
+   "ULTIMATE   99,99 €  + bonus",
+   "           (pas d'histoire en +)",
+   "✓ verdict dans la vidéo"
+  ],
+  "pose": "pointe",
+  "cta": "Tu prends laquelle ?"
+ },
+ {
+  "id": "D-liberer-place",
+  "pillar": "gaming",
+  "before": "GTA 6 :",
+  "hl": "libère de la place",
+  "after": "",
+  "tease": "fais-le avant le 19",
+  "screen": [
+   "stockage — console",
+   "████████████████░ 94 %",
+   "> Comment libérer 212 Go ?",
+   "✓ 4 astuces de l'IA"
+  ],
+  "pose": "choque",
+  "cta": "Lance le préchargement"
+ },
+ {
+  "id": "E-carte",
+  "pillar": "gaming",
+  "before": "La carte de GTA 6",
+  "hl": "en 40 s",
+  "after": "",
+  "tease": "2 fois plus grande ?",
+  "screen": [
+   "leonida.map",
+   "📍 Vice City",
+   "📍 The Keys",
+   "📍 Port Gellhorn",
+   "📍 Grassrivers"
+  ],
+  "pose": "ordi",
+  "cta": "Tu vas où en premier ?"
+ },
+ {
   "id": "01-jaquette",
   "pillar": "gaming",
   "before": "Ta photo en",

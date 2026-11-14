@@ -14,7 +14,9 @@
 
 ## Planning
 
-| Date | # | Titre de couverture | Sujet |
+> **Mis à jour** : avant la sortie, on parle du jeu lui-même (`06-scripts-gta6-avant-sortie.md`, du 15 au 18/11). Le jour J reste le script 5. Les scripts ci-dessous (sauf le 5) passent **à partir du 20/11**, un par jour. Le tableau suivant est l'ancien planning, garde-le seulement pour l'ordre.
+
+| Date (ancien planning) | # | Titre de couverture | Sujet |
 |---|---|---|---|
 | sam. 15/11 (J-4) | 1 | Ta photo en jaquette GTA 6 | Tuto image IA |
 | dim. 16/11 (J-3) | 2 | L'IA a prédit la fin de GTA 6 | Théories |
@@ -37,7 +39,7 @@ Publie entre **18 h et 20 h** (après les cours/le travail). Le Jour J, publie *
 
 | Plan | À l'écran | Texte à l'écran / 🎙 voix off |
 |---|---|---|
-| 0–2 s | Le résultat final (ta jaquette avec ton avatar ou une photo de pote, avec accord) | « Le 19 novembre, tout le monde va poster ça 👀 » |
+| 0–2 s | Le résultat final (ta jaquette avec ton avatar ou une photo de pote, avec accord) | « Tout le monde poste ça depuis la sortie de GTA 6 👀 » |
 | 2–6 s | Ouverture de ChatGPT, envoi de la photo | « Étape 1 : envoie une photo de toi à ChatGPT (gratuit) » |
 | 6–14 s | Collage du prompt (flou partiel sur la fin) | « Étape 2 : colle ce prompt… je te l'envoie en entier en DM » |
 | 14–24 s | Génération puis zoom sur le résultat | « Étape 3 : attends 30 secondes… et voilà 🔥 » |
