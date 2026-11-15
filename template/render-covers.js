@@ -21,7 +21,8 @@ const PILLARS = {
 const esc = s => String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;');
 
 function avatarHtml(pose, accent) {
-  const file = path.join(ROOT, 'avatar', `${pose}.png`);
+  let file = path.join(ROOT, 'avatar', `${pose}.png`);
+  if (!fs.existsSync(file)) file = path.join(ROOT, 'avatar', 'default.png');
   if (fs.existsSync(file)) {
     const b64 = fs.readFileSync(file).toString('base64');
     return `<img class="avatar" src="data:image/png;base64,${b64}">`;
@@ -84,7 +85,7 @@ function html(c) {
   .dot{width:16px;height:16px;border-radius:50%}
   .lines{padding:22px 28px 30px;font:500 27px/1.55 'JetBrains Mono',monospace;color:rgba(255,255,255,.85)}
   .sl.cmd{color:#fff}.sl.ok{color:var(--accent)}
-  .avatar{position:absolute;right:30px;top:1010px;width:400px;height:auto;max-height:640px;object-fit:contain;
+  .avatar{position:absolute;right:30px;top:1010px;height:640px;width:auto;object-fit:contain;
      filter:drop-shadow(0 20px 40px rgba(0,0,0,.55))}
   .cta{position:absolute;left:70px;top:1580px;display:inline-flex;gap:12px;align-items:center;
      background:var(--accent);color:#0B0F1E;border-radius:14px;padding:12px 26px;font:800 32px 'JetBrains Mono'}

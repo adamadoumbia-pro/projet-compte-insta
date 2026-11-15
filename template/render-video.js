@@ -1,0 +1,135 @@
+// Fabrique une vidéo verticale 1080x1920 (30 i/s) à partir d'un fichier de scènes JSON.
+// Usage : node template/render-video.js template/videos/A-j4-tout-savoir.json
+// Sortie : videos/<id>.mp4 (piste audio silencieuse : ajoute la musique et la voix dans l'appli).
+
+const fs = require('fs');
+const path = require('path');
+const { execFileSync } = require('child_process');
+const { chromium } = require('playwright');
+
+const ROOT = __dirname;
+const FPS = 30;
+const b64 = f => fs.readFileSync(f).toString('base64');
+
+function page(data) {
+  const avatar = b64(path.join(ROOT, 'avatar', 'default.png'));
+  const neon = b64(path.join(ROOT, '..', 'assets', 'avatar-neon.png'));
+  return `<!doctype html><html><head><meta charset="utf-8"><style>
+*{box-sizing:border-box;margin:0;padding:0}
+:root{--a:${data.accent};--g:${data.glow};--bg:#0B0F1E}
+body{width:1080px;height:1920px;overflow:hidden;background:var(--bg);font-family:'Inter';color:#fff;position:relative}
+.layer{position:absolute;inset:0;opacity:0}
+.glow{position:absolute;inset:0;background:radial-gradient(700px 650px at 80% 70%,var(--g),transparent 70%),radial-gradient(600px 500px at 10% 20%,rgba(80,100,255,.18),transparent 70%)}
+.scan{position:absolute;inset:0;background:repeating-linear-gradient(0deg,rgba(255,255,255,.025) 0 2px,transparent 2px 6px)}
+#neonbg{position:absolute;left:50%;top:0;height:1920px;transform-origin:50% 40%}
+.shade{position:absolute;inset:0;background:linear-gradient(180deg,rgba(11,15,30,.25) 0%,rgba(11,15,30,.1) 35%,rgba(11,15,30,.75) 55%,rgba(11,15,30,.92) 100%)}
+.badge{display:inline-block;border:4px solid var(--a);color:var(--a);border-radius:999px;padding:12px 30px;font:800 36px 'JetBrains Mono';background:rgba(11,15,30,.6)}
+.title{font-weight:900;font-size:118px;line-height:1.08;letter-spacing:-3px;margin-top:36px;text-shadow:0 6px 30px rgba(0,0,0,.5)}
+.hl{background:var(--a);color:#0B0F1E;padding:0 18px;border-radius:18px;text-shadow:none;display:inline-block;margin-top:10px}
+.sub{font:700 46px 'JetBrains Mono';margin-top:36px}
+.wrap{position:absolute;left:70px;right:70px;top:300px}
+.prog{position:absolute;left:70px;right:70px;top:150px;display:flex;gap:12px}
+.seg{flex:1;height:10px;border-radius:5px;background:rgba(255,255,255,.18);overflow:hidden}
+.seg i{display:block;height:100%;width:0;background:var(--a)}
+.num{font:800 40px 'JetBrains Mono';color:var(--a)}
+.emoji{font-size:170px;margin-top:30px;display:inline-block}
+.big{font-weight:900;font-size:128px;line-height:1.05;letter-spacing:-3px;margin-top:30px}
+.psub{font:600 44px/1.35 'Inter';color:rgba(255,255,255,.85);margin-top:30px;max-width:900px}
+#avatar{position:absolute;right:40px;bottom:250px;height:760px;filter:drop-shadow(0 25px 40px rgba(0,0,0,.6))}
+.outro .wrap{text-align:center}
+.cta{display:inline-block;background:var(--a);color:#0B0F1E;border-radius:22px;padding:22px 44px;font-weight:900;font-size:110px;letter-spacing:-2px}
+.name{font:800 40px 'JetBrains Mono';color:rgba(255,255,255,.7);margin-top:30px}
+</style></head><body>
+<div class="glow"></div><div class="scan"></div>
+
+<div class="layer" id="intro">
+  <img id="neonbg" src="data:image/png;base64,${neon}">
+  <div class="shade"></div>
+  <div class="wrap" style="top:1020px"><div class="badge" id="ib">${data.intro.badge}</div>
+    <div class="title" id="it">${data.intro.before}<br><span class="hl">${data.intro.hl}</span></div>
+    <div class="sub" id="is">${data.intro.sub}</div></div>
+</div>
+
+<div class="layer" id="points">
+  <div class="prog">${data.points.map(() => '<div class="seg"><i></i></div>').join('')}</div>
+  <div class="wrap"><div class="num" id="pn"></div><div class="emoji" id="pe"></div>
+    <div class="big" id="pb"></div><div class="psub" id="ps"></div></div>
+</div>
+
+<div class="layer outro" id="outro">
+  <div class="wrap" style="top:330px"><div class="cta" id="oc">${data.outro.title}</div>
+    <div class="sub" id="os">${data.outro.sub}</div><div class="name">${data.outro.name}</div></div>
+</div>
+
+<img id="avatar" src="data:image/png;base64,${avatar}">
+<script>
+const D=${JSON.stringify(data)};
+const ease=t=>1-Math.pow(1-Math.min(Math.max(t,0),1),3);
+const back=t=>{t=Math.min(Math.max(t,0),1);const c=1.7;return 1+(c+1)*Math.pow(t-1,3)+c*Math.pow(t-1,2)};
+const $=id=>document.getElementById(id);
+const show=(id,o)=>$(id).style.opacity=o;
+const anim=(el,t,dy=60)=>{const e=ease(t);el.style.opacity=e;el.style.transform='translateY('+(1-e)*dy+'px)'};
+const I=D.intro.duration, P=D.points.reduce((s,p)=>s+p.duration,0), O=D.outro.duration;
+window.TOTAL=I+P+O;
+window.setT=function(t){
+  const av=$('avatar');
+  ['intro','points','outro'].forEach(id=>show(id,0));
+  if(t<I){
+    show('intro',1); av.style.opacity=0;
+    const nb=$('neonbg'); nb.style.transform='translateX(-50%) scale('+(1.08+0.06*t/I)+')';
+    anim($('ib'),t/0.4); anim($('it'),(t-0.2)/0.5,80); anim($('is'),(t-0.9)/0.5);
+    if(t>I-0.25) $('intro').style.opacity=(I-t)/0.25;
+    return;
+  }
+  let u=t-I;
+  if(u<P){
+    show('points',1);
+    let i=0; while(u>D.points[i].duration){u-=D.points[i].duration;i++}
+    const p=D.points[i], d=p.duration;
+    document.querySelectorAll('.seg i').forEach((s,k)=>s.style.width=(k<i?100:k==i?100*u/d:0)+'%');
+    $('pn').textContent=(i+1)+' / '+D.points.length;
+    $('pe').textContent=p.emoji; $('pb').textContent=p.big; $('ps').textContent=p.sub;
+    anim($('pn'),u/0.3,20);
+    const s=back(u/0.45); $('pe').style.transform='scale('+s+') rotate('+(1-ease(u/0.45))*-20+'deg)'; $('pe').style.opacity=ease(u/0.2);
+    anim($('pb'),(u-0.15)/0.45,90); anim($('ps'),(u-0.6)/0.5,40);
+    const out=Math.max(0,(u-(d-0.25))/0.25); $('points').querySelector('.wrap').style.opacity=1-out;
+    av.style.opacity=ease((t-I)/0.5);
+    const bob=Math.sin(t*2.2)*10; av.style.transform='translateY('+(bob+(1-ease((t-I)/0.6))*300)+'px)';
+    return;
+  }
+  u-=P; show('outro',1);
+  const s=back(u/0.5); $('oc').style.transform='scale('+s+')'; $('oc').style.opacity=ease(u/0.25);
+  anim($('os'),(u-0.5)/0.5);
+  av.style.opacity=1; av.style.transform='translateY('+Math.sin(t*2.2)*10+'px) scale(1.05)';
+  av.style.right='50%'; av.style.marginRight='-'+(av.offsetWidth/2)+'px';
+};
+</script></body></html>`;
+}
+
+(async () => {
+  const cfg = process.argv[2];
+  const data = JSON.parse(fs.readFileSync(cfg, 'utf8'));
+  const outDir = path.join(ROOT, '..', 'videos');
+  const frames = path.join(outDir, '.frames-' + data.id);
+  fs.rmSync(frames, { recursive: true, force: true });
+  fs.mkdirSync(frames, { recursive: true });
+  const browser = await chromium.launch();
+  const pg = await browser.newPage({ viewport: { width: 1080, height: 1920 } });
+  await pg.setContent(page(data), { waitUntil: 'load' });
+  await pg.evaluate(() => document.fonts.ready);
+  const total = await pg.evaluate(() => window.TOTAL);
+  const n = Math.round(total * FPS);
+  for (let f = 0; f < n; f++) {
+    await pg.evaluate(t => window.setT(t), f / FPS);
+    await pg.screenshot({ path: path.join(frames, String(f).padStart(5, '0') + '.jpg'), type: 'jpeg', quality: 90 });
+    if (f % 150 === 0) console.log(`image ${f}/${n}`);
+  }
+  await browser.close();
+  const out = path.join(outDir, data.id + '.mp4');
+  execFileSync('ffmpeg', ['-y', '-loglevel', 'error', '-framerate', String(FPS), '-i', path.join(frames, '%05d.jpg'),
+    '-f', 'lavfi', '-i', 'anullsrc=r=44100:cl=stereo', '-shortest',
+    '-c:v', 'libx264', '-pix_fmt', 'yuv420p', '-profile:v', 'high', '-crf', '20', '-movflags', '+faststart',
+    '-c:a', 'aac', '-b:a', '128k', out]);
+  fs.rmSync(frames, { recursive: true, force: true });
+  console.log('✓', out, total + ' s');
+})();
