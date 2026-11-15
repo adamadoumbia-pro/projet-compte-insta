@@ -61,6 +61,7 @@ body{width:1080px;height:1920px;overflow:hidden;background:var(--bg);font-family
     <div class="sub" id="os">${data.outro.sub}</div><div class="name">${data.outro.name}</div></div>
 </div>
 
+<div id="shadow" style="position:absolute;width:300px;height:40px;border-radius:50%;background:rgba(0,0,0,.45);filter:blur(8px);opacity:0"></div>
 <img id="avatar" src="data:image/png;base64,${avatar}">
 <script>
 const D=${JSON.stringify(data)};
@@ -71,11 +72,33 @@ const show=(id,o)=>$(id).style.opacity=o;
 const anim=(el,t,dy=60)=>{const e=ease(t);el.style.opacity=e;el.style.transform='translateY('+(1-e)*dy+'px)'};
 const I=D.intro.duration, P=D.points.reduce((s,p)=>s+p.duration,0), O=D.outro.duration;
 window.TOTAL=I+P+O;
+const STARTS=[I];{let a=I;for(const p of D.points){STARTS.push(a);a+=p.duration}STARTS.push(a);}
+
+// Animation de l'avatar : respiration, balancement, saut à chaque nouvelle scène.
+function moveAvatar(t, starts, mode){
+  const av=$('avatar'), sh=$('shadow');
+  let last=0; for(const s of starts) if(t>=s) last=s;
+  const u=t-last;                                   // temps depuis la dernière scène
+  const jump = u<0.55 ? Math.sin(Math.PI*u/0.55)*120 : 0;          // saut
+  const land = u>=0.55 && u<0.8 ? Math.sin(Math.PI*(u-0.55)/0.25) : 0; // écrasement à l'atterrissage
+  const pre  = u<0.12 ? Math.sin(Math.PI*u/0.12) : 0;               // prise d'élan
+  const breathe = Math.sin(t*3.1)*0.012;
+  const sx = 1 + land*0.08 + pre*0.06 - breathe, sy = 1 - land*0.10 - pre*0.08 + breathe;
+  const rot = Math.sin(t*1.7)*3 + (u<0.55 ? Math.sin(Math.PI*u/0.55)*-6 : 0);
+  const sway = Math.sin(t*1.3)*12;
+  const scale = mode==='outro'?1.12:1;
+  av.style.transformOrigin='50% 100%';
+  av.style.transform='translate('+sway+'px,'+(-jump)+'px) rotate('+rot+'deg) scale('+(sx*scale)+','+(sy*scale)+')';
+  const r=av.getBoundingClientRect();
+  sh.style.left=(av.offsetLeft+av.offsetWidth/2-150+sway)+'px'; sh.style.top=(av.offsetTop+av.offsetHeight-25)+'px';
+  sh.style.opacity=av.style.opacity*0.9; sh.style.transform='scale('+(1-jump/300)+')';
+}
+
 window.setT=function(t){
   const av=$('avatar');
   ['intro','points','outro'].forEach(id=>show(id,0));
   if(t<I){
-    show('intro',1); av.style.opacity=0;
+    show('intro',1); av.style.opacity=0; $('shadow').style.opacity=0;
     const nb=$('neonbg'); nb.style.transform='translateX(-50%) scale('+(1.08+0.06*t/I)+')';
     anim($('ib'),t/0.4); anim($('it'),(t-0.2)/0.5,80); anim($('is'),(t-0.9)/0.5);
     if(t>I-0.25) $('intro').style.opacity=(I-t)/0.25;
@@ -93,15 +116,15 @@ window.setT=function(t){
     const s=back(u/0.45); $('pe').style.transform='scale('+s+') rotate('+(1-ease(u/0.45))*-20+'deg)'; $('pe').style.opacity=ease(u/0.2);
     anim($('pb'),(u-0.15)/0.45,90); anim($('ps'),(u-0.6)/0.5,40);
     const out=Math.max(0,(u-(d-0.25))/0.25); $('points').querySelector('.wrap').style.opacity=1-out;
-    av.style.opacity=ease((t-I)/0.5);
-    const bob=Math.sin(t*2.2)*10; av.style.transform='translateY('+(bob+(1-ease((t-I)/0.6))*300)+'px)';
+    av.style.opacity=ease((t-I)/0.3);
+    moveAvatar(t,STARTS,'points');
     return;
   }
   u-=P; show('outro',1);
   const s=back(u/0.5); $('oc').style.transform='scale('+s+')'; $('oc').style.opacity=ease(u/0.25);
   anim($('os'),(u-0.5)/0.5);
-  av.style.opacity=1; av.style.transform='translateY('+Math.sin(t*2.2)*10+'px) scale(1.05)';
-  av.style.right='50%'; av.style.marginRight='-'+(av.offsetWidth/2)+'px';
+  av.style.opacity=1; av.style.right='50%'; av.style.marginRight='-'+(av.offsetWidth/2)+'px';
+  moveAvatar(t,STARTS,'outro');
 };
 </script></body></html>`;
 }

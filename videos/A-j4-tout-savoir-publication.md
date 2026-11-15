@@ -12,12 +12,12 @@ Si une info est fausse, dis-le-moi : je corrige la vidéo en 2 minutes.
 ## Instagram (Reel)
 1. **+** → **Reel** → choisis la vidéo.
 2. **Musique** : choisis un son tendance (ambiance rétro ou synthwave), volume bas.
-3. **Voix (facultatif)** : ajoute les textes ci-dessous avec **Texte → Texte en voix**, un par passage.
+3. **Voix** : ajoute les textes ci-dessous avec **Texte → Texte en voix**, un texte par info (chaque info dure 5,5 s ; l'avatar saute à chaque nouvelle info).
 4. **Couverture** : « Modifier la couverture » → « Ajouter depuis la pellicule » → `A-j4-tout-savoir.png`.
 5. Colle la **légende** ci-dessous et publie.
 
 ## TikTok
-Mêmes étapes : son tendance, puis éventuellement **Texte → Synthèse vocale**, puis la couverture et la légende.
+Mêmes étapes : son tendance, puis **Texte → Synthèse vocale**, puis la couverture et la légende.
 
 ## YouTube Shorts
 Importe la vidéo depuis l'appli YouTube, ajoute un son de la bibliothèque YouTube.
