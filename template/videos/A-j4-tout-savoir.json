@@ -14,39 +14,49 @@
       "duration": 2.36,
       "emoji": "⏳",
       "big": "19 novembre",
-      "sub": "La date de sortie"
+      "sub": "La date de sortie",
+      "hand": "main-pointe"
     },
     {
       "duration": 2.94,
       "emoji": "🎮",
       "big": "PS5 & Xbox Series",
-      "sub": "Les consoles au lancement"
+      "sub": "Les consoles au lancement",
+      "hand": "main-paix"
     },
     {
       "duration": 3.83,
       "emoji": "💻",
       "big": "PC : plus tard",
-      "sub": "Aucune date annoncée"
+      "sub": "Aucune date annoncée",
+      "hand": "main-salut",
+      "expr": "tete-serieux"
     },
     {
       "duration": 4.05,
       "emoji": "💾",
       "big": "+200 Go",
-      "sub": "Le préchargement est ouvert : fais de la place"
+      "sub": "Le préchargement est ouvert : fais de la place",
+      "hand": "main-rock",
+      "expr": "tete-surpris"
     },
     {
       "duration": 3.81,
       "emoji": "💶",
       "big": "79,99 €",
-      "sub": "Édition Standard · Ultimate à 99,99 €"
+      "sub": "Édition Standard · Ultimate à 99,99 €",
+      "hand": "main-pouce"
     }
   ],
   "outro": {
     "duration": 4.2,
     "title": "Abonne-toi",
     "sub": "Je te fais le résumé le jour J 🔔",
-    "name": "Adam | Astuces IA"
+    "name": "Adam | Astuces IA",
+    "hand": "main-coeur"
   },
   "voice": "audio/A-voix.mp3",
-  "voiceOffset": 0.2
+  "voiceOffset": 0.2,
+  "rig": true,
+  "lips": "template/videos/A-levres.json"
 }

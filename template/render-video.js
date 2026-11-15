@@ -14,6 +14,16 @@ const b64 = f => fs.readFileSync(f).toString('base64');
 function page(data) {
   const avatar = b64(path.join(ROOT, 'avatar', 'default.png'));
   const neon = b64(path.join(ROOT, '..', 'assets', 'avatar-neon.png'));
+  const R = n => 'data:image/png;base64,' + b64(path.join(ROOT, 'avatar', 'rig', n + '.png'));
+  const SP = n => 'data:image/png;base64,' + b64(path.join(ROOT, 'avatar', 'sprites', n + '.png'));
+  const hands = [...new Set([...(data.points || []).map(p => p.hand), data.outro.hand].filter(Boolean))];
+  const exprs = [...new Set([...(data.points || []).map(p => p.expr), 'tete-clin-oeil'].filter(Boolean))];
+  const lips = data.rig ? JSON.parse(fs.readFileSync(path.join(ROOT, '..', data.lips), 'utf8')) : [];
+  const avatarHtml = data.rig ? `<div id="avatar" class="rig">
+    <div id="headbox"><img src="${R('tete')}"><img id="mDents" src="${R('bouche-dents')}"><img id="mOuv" src="${R('bouche-ouverte')}">
+    <img id="eFerm" src="${R('yeux-fermes')}">${exprs.map(e => `<img class="expr" data-e="${e}" src="${R(e)}">`).join('')}</div>
+    ${hands.map(h => `<img class="hand" data-h="${h}" src="${SP(h)}">`).join('')}</div>`
+    : `<img id="avatar" src="data:image/png;base64,${avatar}">`;
   return `<!doctype html><html><head><meta charset="utf-8"><style>
 *{box-sizing:border-box;margin:0;padding:0}
 :root{--a:${data.accent};--g:${data.glow};--bg:#0B0F1E}
@@ -36,6 +46,11 @@ body{width:1080px;height:1920px;overflow:hidden;background:var(--bg);font-family
 .big{font-weight:900;font-size:128px;line-height:1.05;letter-spacing:-3px;margin-top:30px}
 .psub{font:600 44px/1.35 'Inter';color:rgba(255,255,255,.85);margin-top:30px;max-width:900px}
 #avatar{position:absolute;right:40px;bottom:250px;height:760px;filter:drop-shadow(0 25px 40px rgba(0,0,0,.6))}
+.rig{height:auto!important;width:560px;right:60px!important;bottom:170px!important;filter:drop-shadow(0 25px 40px rgba(0,0,0,.6))}
+#headbox{position:relative;width:560px;-webkit-mask-image:linear-gradient(180deg,#000 82%,transparent 100%)}
+#headbox img{position:absolute;left:0;top:0;width:100%}#headbox img:first-child{position:relative}
+#mDents,#mOuv,#eFerm,.expr{opacity:0}
+.hand{position:absolute;width:250px;left:-210px;top:300px;opacity:0;transform-origin:70% 90%;filter:drop-shadow(0 12px 20px rgba(0,0,0,.5))}
 .outro .wrap{text-align:center}
 .cta{display:inline-block;background:var(--a);color:#0B0F1E;border-radius:22px;padding:22px 44px;font-weight:900;font-size:110px;letter-spacing:-2px}
 .name{font:800 40px 'JetBrains Mono';color:rgba(255,255,255,.7);margin-top:30px}
@@ -62,8 +77,9 @@ body{width:1080px;height:1920px;overflow:hidden;background:var(--bg);font-family
 </div>
 
 <div id="shadow" style="position:absolute;width:300px;height:40px;border-radius:50%;background:rgba(0,0,0,.45);filter:blur(8px);opacity:0"></div>
-<img id="avatar" src="data:image/png;base64,${avatar}">
+${avatarHtml}
 <script>
+const LIPS=${JSON.stringify(lips)};
 const D=${JSON.stringify(data)};
 const ease=t=>1-Math.pow(1-Math.min(Math.max(t,0),1),3);
 const back=t=>{t=Math.min(Math.max(t,0),1);const c=1.7;return 1+(c+1)*Math.pow(t-1,3)+c*Math.pow(t-1,2)};
@@ -79,7 +95,7 @@ function moveAvatar(t, starts, mode){
   const av=$('avatar'), sh=$('shadow');
   let last=0; for(const s of starts) if(t>=s) last=s;
   const u=t-last;                                   // temps depuis la dernière scène
-  const jump = u<0.55 ? Math.sin(Math.PI*u/0.55)*120 : 0;          // saut
+  const jump = u<0.55 ? Math.sin(Math.PI*u/0.55)*(D.rig?45:120) : 0;          // saut
   const land = u>=0.55 && u<0.8 ? Math.sin(Math.PI*(u-0.55)/0.25) : 0; // écrasement à l'atterrissage
   const pre  = u<0.12 ? Math.sin(Math.PI*u/0.12) : 0;               // prise d'élan
   const breathe = Math.sin(t*3.1)*0.012;
@@ -91,9 +107,24 @@ function moveAvatar(t, starts, mode){
   av.style.transform='translate('+sway+'px,'+(-jump)+'px) rotate('+rot+'deg) scale('+(sx*scale)+','+(sy*scale)+')';
   const r=av.getBoundingClientRect();
   sh.style.left=(av.offsetLeft+av.offsetWidth/2-150+sway)+'px'; sh.style.top=(av.offsetTop+av.offsetHeight-25)+'px';
-  sh.style.opacity=av.style.opacity*0.9; sh.style.transform='scale('+(1-jump/300)+')';
+  sh.style.opacity=D.rig?0:av.style.opacity*0.9; sh.style.transform='scale('+(1-jump/300)+')';
 }
 
+// Bouche synchronisée sur la voix, clignement des yeux, expressions et gestes des mains.
+function face(t, hand, expr, exprT){
+  if(!D.rig) return;
+  const f=Math.floor((t-(D.voiceOffset||0))*30/2)*2, lv=(f>=0&&f<LIPS.length)?LIPS[f]:0;
+  const showExpr = expr && exprT>=0 && exprT<0.7;
+  document.querySelectorAll('.expr').forEach(e=>e.style.opacity=(showExpr&&e.dataset.e===expr)?1:0);
+  $('mDents').style.opacity=(!showExpr&&lv===1)?1:0; $('mOuv').style.opacity=(!showExpr&&lv===2)?1:0;
+  const bl=(t%2.9)<0.13; $('eFerm').style.opacity=(!showExpr&&bl)?1:0;
+  document.querySelectorAll('.hand').forEach(h=>{
+    if(h.dataset.h!==hand.name){h.style.opacity=0;return}
+    const u=hand.u, s=back(u/0.4), w=Math.sin(t*6)*6;
+    h.style.opacity=ease(u/0.15)*(hand.out?1-ease(hand.out):1);
+    h.style.transform='scale('+s+') rotate('+((1-ease(u/0.4))*-35+w)+'deg)';
+  });
+}
 window.setT=function(t){
   const av=$('avatar');
   ['intro','points','outro'].forEach(id=>show(id,0));
@@ -118,13 +149,16 @@ window.setT=function(t){
     const out=Math.max(0,(u-(d-0.25))/0.25); $('points').querySelector('.wrap').style.opacity=1-out;
     av.style.opacity=ease((t-I)/0.3);
     moveAvatar(t,STARTS,'points');
+    face(t,{name:p.hand,u:u-0.15,out:Math.max(0,(u-(d-0.3))/0.3)},p.expr,u-0.05);
     return;
   }
   u-=P; show('outro',1);
   const s=back(u/0.5); $('oc').style.transform='scale('+s+')'; $('oc').style.opacity=ease(u/0.25);
   anim($('os'),(u-0.5)/0.5);
-  av.style.opacity=1; av.style.right='50%'; av.style.marginRight='-'+(av.offsetWidth/2)+'px';
+  av.style.opacity=1; av.style.setProperty('right','50%','important'); av.style.marginRight='-'+(av.offsetWidth/2)+'px';
   moveAvatar(t,STARTS,'outro');
+  const vEnd=(D.voiceOffset||0)+LIPS.length/30;
+  face(t,{name:D.outro.hand,u:u-0.3},t>vEnd-0.1?'tete-clin-oeil':null,t>vEnd-0.1?0.1:-1);
 };
 </script></body></html>`;
 }
