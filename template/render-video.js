@@ -149,10 +149,26 @@ window.setT=function(t){
   }
   await browser.close();
   const out = path.join(outDir, data.id + '.mp4');
+  const tmp = out.replace('.mp4', '.muet.mp4');
   execFileSync('ffmpeg', ['-y', '-loglevel', 'error', '-framerate', String(FPS), '-i', path.join(frames, '%05d.jpg'),
-    '-f', 'lavfi', '-i', 'anullsrc=r=44100:cl=stereo', '-shortest',
-    '-c:v', 'libx264', '-pix_fmt', 'yuv420p', '-profile:v', 'high', '-crf', '20', '-movflags', '+faststart',
-    '-c:a', 'aac', '-b:a', '128k', out]);
+    '-c:v', 'libx264', '-pix_fmt', 'yuv420p', '-profile:v', 'high', '-crf', '20', tmp]);
+  const music = path.join(outDir, '.musique-' + data.id + '.wav');
+  execFileSync('python3', ['-I', path.join(ROOT, 'musique-synthwave.py'), String(total + 1), music]);
+  const inputs = ['-i', tmp, '-i', music];
+  let filter;
+  if (data.voice) {
+    inputs.push('-i', path.join(ROOT, '..', data.voice));
+    const d = Math.round((data.voiceOffset || 0) * 1000);
+    // musique à -20 dB, baissée automatiquement quand la voix parle
+    filter = `[2:a]adelay=${d}|${d},aformat=channel_layouts=stereo,loudnorm=I=-14:TP=-1.5,asplit=2[v][vk0];[vk0]apad[vk];` +
+             `[1:a]volume=0.22[m];[m][vk]sidechaincompress=threshold=0.03:ratio=6:attack=20:release=300[md];` +
+             `[md][v]amix=inputs=2:duration=longest:normalize=0,apad[a]`;
+  } else {
+    filter = `[1:a]volume=0.5,apad[a]`;
+  }
+  execFileSync('ffmpeg', ['-y', '-loglevel', 'error', ...inputs, '-filter_complex', filter,
+    '-map', '0:v', '-map', '[a]', '-c:v', 'copy', '-c:a', 'aac', '-b:a', '192k', '-t', String(total), '-movflags', '+faststart', out]);
+  fs.rmSync(tmp); fs.rmSync(music);
   fs.rmSync(frames, { recursive: true, force: true });
   console.log('✓', out, total + ' s');
 })();
