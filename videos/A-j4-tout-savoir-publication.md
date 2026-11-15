@@ -24,6 +24,4 @@ Date, consoles, PC, taille, prix : tout ce qu'il faut savoir en 25 secondes.
 Abonne-toi, je te fais le résumé le jour J 🔔
 
 #gta6 #gtavi #ps5 #xbox #gaming #vicecity #jeuxvideo
-
-🎙 Voix : ElevenLabs
 ```
