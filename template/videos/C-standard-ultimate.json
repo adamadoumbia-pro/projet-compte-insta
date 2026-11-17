@@ -1,0 +1,19 @@
+{
+  "id": "C-standard-ultimate",
+  "accent": "#FF3EA5",
+  "glow": "rgba(255,62,165,.38)",
+  "name": "Adam | Astuces IA",
+  "tag": "GTA 6 · J-2",
+  "lips": "template/videos/C-levres.json",
+  "voice": "audio/C-voix.mp3",
+  "voiceOffset": 0.2,
+  "intro": { "duration": 3.5, "chip": "GTA 6 · J-2", "title": "Standard ou <span class='hl'>Ultimate ?</span>", "sub": "Laquelle acheter 👇" },
+  "points": [
+    { "duration": 3.5, "title": "Standard : <span class='hl'>79,99&nbsp;€</span>", "sub": "Le jeu complet", "pose": "pose-poches", "side": "right" },
+    { "duration": 3.5, "title": "Ultimate : <span class='hl'>99,99&nbsp;€</span>", "sub": "20 € de plus", "pose": "pose-bras-croises", "side": "left" },
+    { "duration": 3.5, "title": "Les <span class='hl'>bonus</span>", "sub": "Véhicules, armes et tenues en plus", "pose": "pose-accroupi-pointe", "side": "right" },
+    { "duration": 3.5, "title": "Pas d'histoire <span class='hl'>en plus</span>", "sub": "Et l'Ultimate existe seulement en numérique", "pose": "pose-assis", "side": "left" },
+    { "duration": 3.5, "title": "Le verdict : <span class='hl'>Standard</span>", "sub": "Si tu veux juste l'histoire", "pose": "pose-shaka", "side": "right" }
+  ],
+  "outro": { "duration": 4, "chip": "À toi", "title": "Tu prends <span class='hl'>laquelle ?</span>", "sub": "Dis-le en commentaire 👇", "pose": "pose-poches", "side": "center" }
+}
