@@ -1,0 +1,13 @@
+[excited] GTA 6 sort demain… et ta console est pleine ? Libère deux cents gigas en deux minutes.
+
+{ask} J'ai demandé à l'IA. Voilà ses quatre étapes.
+
+{s1} Un : supprime les jeux que t'as finis. Ils restent dans ta bibliothèque.
+
+{s2} Deux : vide tes captures et tes vidéos.
+
+{s3} Trois : mets tes vieux jeux sur un disque externe.
+
+{s4} Quatre : lance le préchargement ce soir, pour jouer dès la sortie !
+
+{outro} [upbeat] Abonne-toi, demain je te fais le résumé du jour J !

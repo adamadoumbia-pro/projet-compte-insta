@@ -1,0 +1,21 @@
+{
+  "id": "D-liberer-place",
+  "accent": "#FF3EA5",
+  "glow": "rgba(255,62,165,.35)",
+  "voice": "audio/D-voix.mp3",
+  "lips": "template/videos/D-levres.json",
+  "align": "template/videos/D-mots.json",
+  "voiceOffset": 0.2,
+  "title": "Libère <span>200&nbsp;Go</span><br>en 2 minutes",
+  "chip": "▶ TUTO IA · J-1",
+  "camLabel": "LIVE",
+  "question": "Ma PS5 a 120 Go libres. Comment libérer 200 Go pour GTA 6 sans rien perdre ?",
+  "answerIntro": "Voici 4 étapes rapides :",
+  "steps": [
+    "Supprime les jeux finis : ils restent dans ta bibliothèque",
+    "Vide tes captures et tes vidéos",
+    "Mets tes vieux jeux sur un disque externe",
+    "Lance le préchargement ce soir"
+  ],
+  "outro": { "a": "Abonne-toi 🔔", "b": "Demain : le résumé du jour J" }
+}

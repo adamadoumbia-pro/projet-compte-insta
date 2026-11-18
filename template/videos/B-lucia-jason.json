@@ -1,0 +1,62 @@
+{
+  "id": "B-lucia-jason",
+  "accent": "#FF3EA5",
+  "glow": "rgba(255,62,165,.35)",
+  "rig": true,
+  "lips": "template/videos/B-levres.json",
+  "voice": "audio/B-voix.mp3",
+  "voiceOffset": 0.2,
+  "intro": {
+    "duration": 3.58,
+    "badge": "GTA 6 · J-3",
+    "before": "Qui sont",
+    "hl": "Lucia & Jason ?",
+    "sub": "Le duo de GTA 6 👀"
+  },
+  "points": [
+    {
+      "duration": 2.79,
+      "emoji": "👫",
+      "big": "Un duo",
+      "sub": "Cette fois, l'histoire suit deux héros",
+      "hand": "main-paix"
+    },
+    {
+      "duration": 2.81,
+      "emoji": "🗽",
+      "big": "Lucia",
+      "sub": "Elle vient de Liberty City",
+      "hand": "main-pointe"
+    },
+    {
+      "duration": 3.65,
+      "emoji": "⛓️",
+      "big": "Passée par la prison",
+      "sub": "D'après les bandes-annonces",
+      "hand": "main-salut",
+      "expr": "tete-surpris"
+    },
+    {
+      "duration": 3.44,
+      "emoji": "🎖️",
+      "big": "Jason",
+      "sub": "Un ancien militaire, selon la presse",
+      "hand": "main-poing",
+      "expr": "tete-serieux"
+    },
+    {
+      "duration": 3.5,
+      "emoji": "🚗",
+      "big": "Bonnie & Clyde",
+      "sub": "Un couple en cavale à Leonida",
+      "hand": "main-rock"
+    }
+  ],
+  "outro": {
+    "duration": 5.0,
+    "title": "Team Lucia ou Jason ?",
+    "sub": "Dis-le en commentaire 👇",
+    "name": "Adam | Astuces IA",
+    "hand": "main-pointe-cote"
+  }
+}

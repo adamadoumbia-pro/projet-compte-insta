@@ -1,0 +1,257 @@
+[
+ {
+  "id": "A-j4-tout-savoir",
+  "pillar": "gaming",
+  "before": "GTA 6 dans 4 jours :",
+  "hl": "tout savoir",
+  "after": "",
+  "tease": "le point n°4 va te surprendre",
+  "screen": [
+   "gta6 — J-4",
+   "⏳ 19 novembre",
+   "🎮 PS5 · Xbox Series",
+   "💻 PC : plus tard",
+   "💾 +200 Go · 💶 79,99 €"
+  ],
+  "pose": "neon",
+  "cta": "Abonne-toi pour le jour J"
+ },
+ {
+  "id": "B-lucia-jason",
+  "pillar": "gaming",
+  "before": "Qui sont",
+  "hl": "Lucia et Jason ?",
+  "after": "",
+  "tease": "le passé de Lucia…",
+  "screen": [
+   "personnages.txt",
+   "LUCIA · Liberty City",
+   "        · passé en prison",
+   "JASON · ancien militaire",
+   "→ team Lucia ou team Jason ?"
+  ],
+  "pose": "bras-croises",
+  "cta": "Team Lucia ou Jason ?"
+ },
+ {
+  "id": "C-standard-ultimate",
+  "pillar": "gaming",
+  "before": "Standard ou Ultimate :",
+  "hl": "laquelle acheter ?",
+  "after": "",
+  "tease": "ne te fais pas avoir",
+  "screen": [
+   "comparatif.txt",
+   "STANDARD   79,99 €  le jeu",
+   "ULTIMATE   99,99 €  + bonus",
+   "           (pas d'histoire en +)",
+   "✓ verdict dans la vidéo"
+  ],
+  "pose": "pointe",
+  "cta": "Tu prends laquelle ?"
+ },
+ {
+  "id": "D-liberer-place",
+  "pillar": "gaming",
+  "before": "GTA 6 :",
+  "hl": "libère de la place",
+  "after": "",
+  "tease": "fais-le avant le 19",
+  "screen": [
+   "stockage — console",
+   "████████████████░ 94 %",
+   "> Comment libérer 212 Go ?",
+   "✓ 4 astuces de l'IA"
+  ],
+  "pose": "choque",
+  "cta": "Lance le préchargement"
+ },
+ {
+  "id": "E-carte",
+  "pillar": "gaming",
+  "before": "La carte de GTA 6",
+  "hl": "en 40 s",
+  "after": "",
+  "tease": "2 fois plus grande ?",
+  "screen": [
+   "leonida.map",
+   "📍 Vice City",
+   "📍 The Keys",
+   "📍 Port Gellhorn",
+   "📍 Grassrivers"
+  ],
+  "pose": "ordi",
+  "cta": "Tu vas où en premier ?"
+ },
+ {
+  "id": "01-jaquette",
+  "pillar": "gaming",
+  "before": "Ta photo en",
+  "hl": "jaquette GTA 6",
+  "after": "",
+  "tease": "le résultat est fou",
+  "screen": [
+   "chatgpt — image",
+   "> [photo.jpg] envoyée",
+   "> Transforme la personne en héros",
+   "  de jaquette néon, Floride…",
+   "✓ image générée"
+  ],
+  "pose": "pointe",
+  "cta": "Commente « GTA »"
+ },
+ {
+  "id": "02-fin",
+  "pillar": "gaming",
+  "before": "L'IA a prédit",
+  "hl": "la fin de GTA 6",
+  "after": "",
+  "tease": "la théorie n°3 fait peur",
+  "screen": [
+   "claude — chat",
+   "> Invente 3 fins pour Lucia",
+   "  et Jason à Vice City…",
+   "1. La cavale parfaite",
+   "2. La trahison",
+   "3. ██████████ 😳"
+  ],
+  "pose": "choque",
+  "cta": "Commente « GTA »"
+ },
+ {
+  "id": "03-france",
+  "pillar": "gaming",
+  "before": "GTA 6…",
+  "hl": "mais en France",
+  "after": "",
+  "tease": "attends de voir Marseille",
+  "screen": [
+   "chatgpt — image",
+   "> Marseille, Vieux-Port,",
+   "  ambiance néon, palmiers…",
+   "✓ Paris  ✓ Lyon  ✓ Marseille"
+  ],
+  "pose": "ordi",
+  "cta": "Commente « GTA »"
+ },
+ {
+  "id": "04-poser-son-jour",
+  "pillar": "job",
+  "before": "L'IA pose",
+  "hl": "ton jour le 19",
+  "after": "",
+  "tease": "ton patron va accepter",
+  "screen": [
+   "mail — brouillon",
+   "Objet : Congé mercredi 19/11",
+   "Bonjour,",
+   "Je souhaiterais poser une",
+   "journée pour raison perso…"
+  ],
+  "pose": "pouce",
+  "cta": "Commente « GTA »"
+ },
+ {
+  "id": "05-jour-j",
+  "pillar": "gaming",
+  "before": "GTA 6 est sorti :",
+  "hl": "le résumé en 45 s",
+  "after": "",
+  "tease": "tout ce qu'il faut savoir",
+  "screen": [
+   "claude — résumé",
+   "> Résume l'annonce officielle",
+   "  en 5 points…",
+   "1. ……  2. ……  3. ……",
+   "4. ……  5. ……"
+  ],
+  "pose": "neon",
+  "cta": "Commente « GTA »"
+ },
+ {
+  "id": "06-5-prompts",
+  "pillar": "gaming",
+  "before": "",
+  "hl": "5 prompts",
+  "after": "style néon Vice City",
+  "tease": "le n°4 est mon préféré",
+  "screen": [
+   "prompts.txt",
+   "01  portrait néon",
+   "02  ta voiture",
+   "03  ta ville",
+   "04  affiche de film ★",
+   "05  fond d'écran"
+  ],
+  "pose": "pointe",
+  "cta": "Commente « GTA »"
+ },
+ {
+  "id": "07-heures",
+  "pillar": "gaming",
+  "before": "Combien d'heures pour",
+  "hl": "finir GTA 6 ?",
+  "after": "",
+  "tease": "l'IA a fait mon planning",
+  "screen": [
+   "planning — semaine",
+   "LUN  cours · 2h jeu",
+   "MAR  cours · 1h jeu",
+   "…",
+   "FIN ESTIMÉE : ██/██ 💀"
+  ],
+  "pose": "choque",
+  "cta": "Commente « GTA »"
+ },
+ {
+  "id": "08-mission",
+  "pillar": "gaming",
+  "before": "L'IA écrit",
+  "hl": "TA mission GTA",
+  "after": "",
+  "tease": "avec ton prénom dedans",
+  "screen": [
+   "mission.txt",
+   "MISSION : « Le kebab maudit »",
+   "Briefing : un type louche",
+   "t'attend au Vieux-Port…",
+   "Récompense : 1 sauce samouraï"
+  ],
+  "pose": "manette",
+  "cta": "Commente « GTA »"
+ },
+ {
+  "id": "09-voiture",
+  "pillar": "gaming",
+  "before": "Ta voiture",
+  "hl": "version GTA 6",
+  "after": "",
+  "tease": "même une Clio",
+  "screen": [
+   "chatgpt — image",
+   "> [ma-voiture.jpg]",
+   "> Version néon, boulevard",
+   "  de bord de mer, la nuit…",
+   "✓ avant / après"
+  ],
+  "pose": "manette",
+  "cta": "Commente « GTA »"
+ },
+ {
+  "id": "10-commerce",
+  "pillar": "business",
+  "before": "Ton commerce",
+  "hl": "version GTA",
+  "after": "",
+  "tease": "affiche pro en 2 min",
+  "screen": [
+   "canva — affiche",
+   "KEBAB DU PORT",
+   "Menu spécial jeu de l'année",
+   "-20 % le 19/11",
+   "[image néon IA]"
+  ],
+  "pose": "bras-croises",
+  "cta": "Commente « PUB »"
+ }
+]
