@@ -27,8 +27,9 @@ body{width:1080px;height:1920px;overflow:hidden;background:#0B0F1E;color:#fff;fo
 .face img{position:absolute;left:-12%;top:-4%;width:124%}.o{opacity:0}
 #rec{position:absolute;right:60px;top:410px;font:800 26px 'JetBrains Mono';color:#fff;background:rgba(225,29,72,.9);padding:4px 14px;border-radius:8px}
 #win{position:absolute;left:60px;right:60px;top:470px;height:800px;background:#141a33;border:3px solid rgba(255,255,255,.18);border-radius:36px;overflow:hidden;box-shadow:0 30px 80px rgba(0,0,0,.5)}
-.bar{height:80px;background:#1b2245;display:flex;align-items:center;gap:14px;padding:0 30px;font:600 30px 'JetBrains Mono';color:rgba(255,255,255,.6)}.d{width:20px;height:20px;border-radius:50%}
+.bar{position:relative;z-index:2;height:80px;background:#1b2245;display:flex;align-items:center;gap:14px;padding:0 30px;font:600 30px 'JetBrains Mono';color:rgba(255,255,255,.6)}.d{width:20px;height:20px;border-radius:50%}
 .msg{margin:26px 30px;padding:24px 28px;border-radius:26px;font:500 42px/1.38 Inter}
+#scroll{position:absolute;left:0;right:0;top:80px}
 #me{background:#2b3366;margin-left:150px;min-height:80px}
 #ia{background:#0f1430;border:2px solid rgba(255,255,255,.12);margin-right:60px;opacity:0}
 #ia .st{display:flex;gap:16px;margin-top:14px;padding:6px 10px;border-radius:14px;transition:none}
@@ -43,8 +44,8 @@ body{width:1080px;height:1920px;overflow:hidden;background:#0B0F1E;color:#fff;fo
 <div id="cam"><div class="face"><img src="${RIG('tete')}"><img class="o" id="mD" src="${RIG('bouche-dents')}"><img class="o" id="mO" src="${RIG('bouche-ouverte')}"><img class="o" id="eF" src="${RIG('yeux-fermes')}"><img class="o" id="wk" src="${RIG('tete-clin-oeil')}"></div></div>
 <div id="rec">● ${d.camLabel}</div>
 <div id="win"><div class="bar"><span class="d" style="background:#ff5f57"></span><span class="d" style="background:#febc2e"></span><span class="d" style="background:#28c840"></span>&nbsp;assistant IA</div>
-<div class="msg" id="me"></div>
-<div class="msg" id="ia"><div id="intro"></div>${d.steps.map((s, i) => `<div class="st" id="st${i}"><b>${i + 1}.</b><span></span></div>`).join('')}</div></div>
+<div id="scroll"><div class="msg" id="me"></div>
+<div class="msg" id="ia"><div id="intro"></div>${d.steps.map((s, i) => `<div class="st" id="st${i}"><b>${i + 1}.</b><span></span></div>`).join('')}</div></div></div>
 <div id="cap"></div>
 <div id="outro"><div class="a">${d.outro.a}</div><div class="b">${d.outro.b}</div></div>
 <script>
@@ -68,6 +69,8 @@ window.setT=function(t){
   D.steps.forEach((s,i)=>{const t0=M['s'+(i+1)], el=$('st'+i); const [txt]=type(s,t0,v,38);
     el.style.display=v>=t0?'flex':'none'; el.querySelector('span').innerHTML=txt+(v>=t0&&txt.length<s.length?'<span class="cur"></span>':'');
     const nx=M['s'+(i+2)]||M.outro; el.classList.toggle('on',v>=t0&&v<nx);});
+  // défilement automatique quand la réponse dépasse la fenêtre
+  const sc=$('scroll'), room=$('win').clientHeight-80-20, over=Math.max(0,sc.scrollHeight-room); sc.style.transform='translateY('+(-over)+'px)';
   // sous-titres mot par mot
   let gi=G.findIndex(g=>v<A.words[g[g.length-1]].e+0.15); if(gi<0)gi=G.length-1;
   const g=G[gi], cap=$('cap'); cap.style.opacity=(v>=A.words[g[0]].s-0.1&&v<A.duration+0.2)?1:0;
