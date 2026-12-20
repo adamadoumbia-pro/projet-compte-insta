@@ -1,6 +1,6 @@
 {
-  "maj": "2026-12-20T13:15:00+01:00",
-  "note": "Pronos du lundi 21/12 ajoutés. Les cotes de lundi sont des estimations à partir de probabilités de marché : vérifie chez ton bookmaker et ne joue pas si la cote est sous la 'cote mini'. Résultats de dimanche saisis à la prochaine mise à jour.",
+  "maj": "2026-12-20T13:45:00+01:00",
+  "note": "Nouveau : fiche complète pour chaque match de foot des 5 grands championnats (score, buts, corners, cartons). Pas de Ligue 1 avant le 3 janvier (trêve). Les cotes marquées ~ sont estimées : vérifie chez ton bookmaker et ne joue pas sous la 'cote mini'.",
   "pronos": [
     {
       "id": "2026-12-20-bri-ips",
@@ -14,7 +14,32 @@
       "confiance": 4,
       "mise": 2,
       "analyse": "Ipswich (18e) n'a plus gagné depuis octobre. Brighton à domicile, gros écart de niveau, tous les modèles donnent ~75 % de victoire locale.",
-      "statut": "en_attente"
+      "statut": "en_attente",
+      "fiche": {
+        "score": "2-0",
+        "scoresAlt": [
+          "3-0",
+          "2-1"
+        ],
+        "buts": {
+          "attendus": "2,8",
+          "plus25": 55,
+          "btts": 40
+        },
+        "corners": {
+          "attendus": "9 à 10",
+          "info": "Brighton 71 corners en 15 matchs contre 52 pour Ipswich. Mais moins de 9,5 corners dans les 5 derniers matchs de Brighton."
+        },
+        "cartons": {
+          "attendus": "3 à 4",
+          "info": "Brighton 35 jaunes, Ipswich 31 cette saison."
+        },
+        "autres": [
+          "Brighton plus de corners que Ipswich (~1.25)",
+          "Ipswich ne marque pas (~1.90)",
+          "Plus de 3,5 cartons (~1.62)"
+        ]
+      }
     },
     {
       "id": "2026-12-20-ars-mun",
@@ -28,7 +53,31 @@
       "confiance": 4,
       "mise": 2,
       "analyse": "Arsenal (34 pts, 1 seule défaite) quasi imbattable à l'Emirates. Leurs difficultés sont à l'extérieur, pas à domicile. United irrégulier.",
-      "statut": "en_attente"
+      "statut": "en_attente",
+      "fiche": {
+        "score": "2-0",
+        "scoresAlt": [
+          "2-1",
+          "3-1"
+        ],
+        "buts": {
+          "attendus": "2,7",
+          "plus25": 52,
+          "btts": 45
+        },
+        "corners": {
+          "attendus": "9 à 11",
+          "info": "Avis partagés : 7 des 8 derniers matchs de United ont eu au moins 9 corners, mais Arsenal n'a pas dépassé 6,5 corners lors de ses 5 derniers matchs."
+        },
+        "cartons": {
+          "attendus": "4 à 5",
+          "info": "Arbitre Jarred Gillett : entre 4,4 et 4,8 cartons par match selon les sources."
+        },
+        "autres": [
+          "Arsenal gagne sans encaisser (~2.40)",
+          "Plus de 3,5 cartons (~1.70)"
+        ]
+      }
     },
     {
       "id": "2026-12-20-nfo-eve",
@@ -42,7 +91,30 @@
       "confiance": 3,
       "mise": 1,
       "analyse": "Deux équipes prudentes, bloc bas. Plusieurs modèles projettent 0-0 ou 1-0. Match fermé attendu.",
-      "statut": "en_attente"
+      "statut": "en_attente",
+      "fiche": {
+        "score": "1-0",
+        "scoresAlt": [
+          "0-0",
+          "1-1"
+        ],
+        "buts": {
+          "attendus": "2,0",
+          "plus25": 35,
+          "btts": 42
+        },
+        "corners": {
+          "attendus": "9",
+          "info": "Aucune statistique de corners fiable trouvée pour ce match : estimation."
+        },
+        "cartons": {
+          "attendus": "4",
+          "info": "Match tendu en bas de tableau : on attend plusieurs cartons."
+        },
+        "autres": [
+          "Match nul ou Forest (1X) (~1.40)"
+        ]
+      }
     },
     {
       "id": "2026-12-20-dep-rma",
@@ -56,7 +128,31 @@
       "confiance": 3,
       "mise": 1.5,
       "analyse": "Real donné à ~72 % de victoire. La victoire sèche paie trop peu : le handicap -1,75 rapporte plus (moitié gagnée si le Real gagne de 2 buts).",
-      "statut": "en_attente"
+      "statut": "en_attente",
+      "fiche": {
+        "score": "0-2",
+        "scoresAlt": [
+          "1-3",
+          "0-1"
+        ],
+        "buts": {
+          "attendus": "2,7",
+          "plus25": 52,
+          "btts": 40
+        },
+        "corners": {
+          "attendus": "10",
+          "info": "Le Real devrait dominer et pousser beaucoup : avantage nettement au Real sur les corners."
+        },
+        "cartons": {
+          "attendus": "4 à 5",
+          "info": "Le Depor devrait multiplier les fautes pour freiner le Real."
+        },
+        "autres": [
+          "Real Madrid gagne (~1.40)",
+          "Real plus de 1,5 but (~1.55)"
+        ]
+      }
     },
     {
       "id": "2026-12-20-fcu-hof",
@@ -70,7 +166,31 @@
       "confiance": 3,
       "mise": 1,
       "analyse": "Union Berlin en pleine glissade. Hoffenheim estimé à 54 % de victoire, seulement 21 % pour Union. La double chance couvre le nul. Cote indicative, à vérifier.",
-      "statut": "en_attente"
+      "statut": "en_attente",
+      "fiche": {
+        "score": "0-2",
+        "scoresAlt": [
+          "1-2",
+          "1-1"
+        ],
+        "buts": {
+          "attendus": "2,6",
+          "plus25": 50,
+          "btts": 48
+        },
+        "corners": {
+          "attendus": "9",
+          "info": "Estimation : Hoffenheim devrait avoir la possession et la majorité des corners."
+        },
+        "cartons": {
+          "attendus": "4",
+          "info": "Union joue dur à domicile, surtout quand il est mené."
+        },
+        "autres": [
+          "Hoffenheim gagne (~2.00)",
+          "Union a perdu 1-2 lors de ses 3 derniers matchs : score exact 1-2 (~9.00), juste pour le fun"
+        ]
+      }
     },
     {
       "id": "2026-12-20-sas-nop",
@@ -196,7 +316,31 @@
       "confiance": 3,
       "mise": 1.5,
       "analyse": "Chelsea a encaissé 3 buts ou plus dans 3 de ses 6 derniers matchs, avec une défense décimée (James, Hato, Anselmino absents). Villa prend des points depuis 11 matchs d'affilée et marque régulièrement. Les modèles voient du 2-1 ou 2-2. Le vainqueur est trop incertain, les buts des deux côtés le sont beaucoup moins.",
-      "statut": "en_attente"
+      "statut": "en_attente",
+      "fiche": {
+        "score": "2-1",
+        "scoresAlt": [
+          "2-2",
+          "1-1"
+        ],
+        "buts": {
+          "attendus": "3,0",
+          "plus25": 63,
+          "btts": 66
+        },
+        "corners": {
+          "attendus": "10",
+          "info": "Chelsea pousse beaucoup à domicile, Villa joue en contre."
+        },
+        "cartons": {
+          "attendus": "4 à 5",
+          "info": "Gros match entre deux équipes du milieu de tableau : on attend de l'intensité."
+        },
+        "autres": [
+          "Plus de 2,5 buts (~1.58)",
+          "Villa ou nul (X2) (~1.80)"
+        ]
+      }
     },
     {
       "id": "2026-12-21-cha-phi",
@@ -239,6 +383,420 @@
       "mise": 1,
       "analyse": "Tendance très marquée : le 'plus' est passé lors des 7 derniers matchs des Canucks favoris à domicile et lors des 6 derniers du Mammoth outsider à l'extérieur. Petite mise : les séries finissent toujours par s'arrêter.",
       "statut": "en_attente"
+    },
+    {
+      "id": "2026-12-20-ray-mal",
+      "date": "2026-12-20T14:00:00+01:00",
+      "sport": "foot",
+      "competition": "Liga",
+      "match": "Rayo Vallecano – Málaga",
+      "pari": "Victoire Rayo",
+      "cote": 1.85,
+      "coteMini": 1.75,
+      "confiance": 2,
+      "mise": 1,
+      "analyse": "Rayo est très solide à Vallecas, son terrain petit et bruyant. Cote estimée : vérifie-la. Peu de données sur Málaga cette saison, d'où une confiance limitée.",
+      "statut": "en_attente",
+      "fiche": {
+        "score": "1-0",
+        "scoresAlt": [
+          "2-1",
+          "1-1"
+        ],
+        "buts": {
+          "attendus": "2,3",
+          "plus25": 45,
+          "btts": 45
+        },
+        "corners": {
+          "attendus": "9 à 10",
+          "info": "Rayo presse haut et obtient beaucoup de corners à domicile."
+        },
+        "cartons": {
+          "attendus": "5",
+          "info": "La Liga est le championnat le plus sanctionné en cartons des 5 grands."
+        },
+        "autres": [
+          "Plus de 4,5 cartons (~1.80)"
+        ]
+      }
+    },
+    {
+      "id": "2026-12-20-sun-cry",
+      "date": "2026-12-20T15:00:00+01:00",
+      "sport": "foot",
+      "competition": "Premier League",
+      "match": "Sunderland – Crystal Palace",
+      "pari": "Sunderland obtient plus de corners que Palace",
+      "cote": 1.62,
+      "coteMini": 1.55,
+      "confiance": 3,
+      "mise": 1,
+      "analyse": "Palace est l'équipe qui obtient le moins de corners de toute la Premier League (45 en 15 matchs). Avec Sunderland à domicile, ce marché est plus sûr que le vainqueur du match.",
+      "statut": "en_attente",
+      "fiche": {
+        "score": "1-1",
+        "scoresAlt": [
+          "2-1",
+          "1-0"
+        ],
+        "buts": {
+          "attendus": "2,4",
+          "plus25": 45,
+          "btts": 52
+        },
+        "corners": {
+          "attendus": "9",
+          "info": "Palace : 45 corners en 15 matchs, le plus faible total du championnat. Sunderland : 48."
+        },
+        "cartons": {
+          "attendus": "4 à 5",
+          "info": "Sunderland a déjà pris 4 cartons rouges, le record du championnat. Plus de 4,5 cartons proposé à ~2.20."
+        },
+        "autres": [
+          "Plus de 4,5 cartons (~2.20)",
+          "Nul (~3.30)"
+        ]
+      }
+    },
+    {
+      "id": "2026-12-20-tor-cag",
+      "date": "2026-12-20T15:00:00+01:00",
+      "sport": "foot",
+      "competition": "Serie A",
+      "match": "Torino – Cagliari",
+      "pari": "Cagliari plus de 3,5 corners",
+      "cote": 1.81,
+      "coteMini": 1.72,
+      "confiance": 3,
+      "mise": 1,
+      "analyse": "Cagliari obtient en moyenne 4,4 corners lors de ses 5 derniers matchs à l'extérieur. Les 9 derniers matchs du Torino ont tous dépassé 3,5 corners au total.",
+      "statut": "en_attente",
+      "fiche": {
+        "score": "2-1",
+        "scoresAlt": [
+          "1-1",
+          "1-0"
+        ],
+        "buts": {
+          "attendus": "2,5",
+          "plus25": 48,
+          "btts": 50
+        },
+        "corners": {
+          "attendus": "9 à 10",
+          "info": "Cagliari : 4,4 corners en moyenne sur ses 5 derniers déplacements."
+        },
+        "cartons": {
+          "attendus": "4 à 5",
+          "info": "Serie A : en moyenne plus de 4 cartons par match."
+        },
+        "autres": [
+          "Torino plus de 1,5 but (~2.60)"
+        ]
+      }
+    },
+    {
+      "id": "2026-12-20-ven-mon",
+      "date": "2026-12-20T15:00:00+01:00",
+      "sport": "foot",
+      "competition": "Serie A",
+      "match": "Venezia – Monza",
+      "pari": "Les deux équipes marquent : Oui",
+      "cote": 1.85,
+      "coteMini": 1.75,
+      "confiance": 2,
+      "mise": 0.5,
+      "analyse": "Match très équilibré : 41 % Venezia, 29 % nul, 30 % Monza selon un modèle. Le vainqueur est trop incertain, je préfère un but de chaque côté. Petite mise.",
+      "statut": "en_attente",
+      "fiche": {
+        "score": "1-1",
+        "scoresAlt": [
+          "2-1",
+          "1-2"
+        ],
+        "buts": {
+          "attendus": "2,5",
+          "plus25": 47,
+          "btts": 55
+        },
+        "corners": {
+          "attendus": "8 à 9",
+          "info": "Plus de 7,5 corners dans 69 % des cas selon un modèle."
+        },
+        "cartons": {
+          "attendus": "4 à 5",
+          "info": "Match entre deux équipes du bas de tableau : tendu."
+        },
+        "autres": [
+          "Plus de 7,5 corners (~1.45)"
+        ]
+      }
+    },
+    {
+      "id": "2026-12-20-scf-vfb",
+      "date": "2026-12-20T15:30:00+01:00",
+      "sport": "foot",
+      "competition": "Bundesliga",
+      "match": "Freiburg – Stuttgart",
+      "pari": "Victoire Freiburg",
+      "cote": 2.1,
+      "coteMini": 2.0,
+      "confiance": 2,
+      "mise": 1,
+      "analyse": "Freiburg est très fort à domicile et Stuttgart peine à l'extérieur. Mais Stuttgart a gagné 5 des 7 derniers face-à-face, d'où une mise réduite. Cote estimée.",
+      "statut": "en_attente",
+      "fiche": {
+        "score": "2-1",
+        "scoresAlt": [
+          "1-1",
+          "2-0"
+        ],
+        "buts": {
+          "attendus": "2,9",
+          "plus25": 58,
+          "btts": 57
+        },
+        "corners": {
+          "attendus": "10",
+          "info": "Deux équipes qui attaquent beaucoup par les côtés."
+        },
+        "cartons": {
+          "attendus": "3 à 4",
+          "info": "La Bundesliga distribue peu de cartons."
+        },
+        "autres": [
+          "Plus de 2,5 buts (~1.65)",
+          "Les deux équipes marquent (~1.65)"
+        ]
+      }
+    },
+    {
+      "id": "2026-12-20-cel-atm",
+      "date": "2026-12-20T16:15:00+01:00",
+      "sport": "foot",
+      "competition": "Liga",
+      "match": "Celta Vigo – Atlético Madrid",
+      "pari": "Victoire Atlético",
+      "cote": 1.9,
+      "coteMini": 1.8,
+      "confiance": 3,
+      "mise": 1.5,
+      "analyse": "Celta est juste au-dessus de la zone de relégation et reste sur une série sans victoire. La cote de l'Atlético paraît généreuse pour l'écart de niveau.",
+      "statut": "en_attente",
+      "fiche": {
+        "score": "0-2",
+        "scoresAlt": [
+          "1-2",
+          "0-1"
+        ],
+        "buts": {
+          "attendus": "2,4",
+          "plus25": 42,
+          "btts": 42
+        },
+        "corners": {
+          "attendus": "9",
+          "info": "L'Atlético laisse souvent le ballon : les corners devraient être assez partagés."
+        },
+        "cartons": {
+          "attendus": "5 à 6",
+          "info": "L'Atlético fait partie des équipes les plus averties de Liga."
+        },
+        "autres": [
+          "Atlético gagne sans encaisser (~3.40)",
+          "Plus de 4,5 cartons (~1.70)"
+        ]
+      }
+    },
+    {
+      "id": "2026-12-20-gen-udi",
+      "date": "2026-12-20T18:00:00+01:00",
+      "sport": "foot",
+      "competition": "Serie A",
+      "match": "Genoa – Udinese",
+      "pari": "Victoire Genoa",
+      "cote": 2.2,
+      "coteMini": 2.05,
+      "confiance": 2,
+      "mise": 1,
+      "analyse": "Genoa est solide à domicile au Marassi. Un modèle projette 2-0, mais Udinese est accrocheur. Cote estimée.",
+      "statut": "en_attente",
+      "fiche": {
+        "score": "1-0",
+        "scoresAlt": [
+          "2-0",
+          "1-1"
+        ],
+        "buts": {
+          "attendus": "2,2",
+          "plus25": 40,
+          "btts": 45
+        },
+        "corners": {
+          "attendus": "8 à 9",
+          "info": "Plus de 7,5 corners dans 69 % des cas selon un modèle."
+        },
+        "cartons": {
+          "attendus": "4 à 5",
+          "info": "Match physique, gros duels au milieu."
+        },
+        "autres": [
+          "Genoa ou nul (1X) (~1.40)",
+          "Moins de 2,5 buts (~1.60)"
+        ]
+      }
+    },
+    {
+      "id": "2026-12-20-ala-elc",
+      "date": "2026-12-20T18:30:00+01:00",
+      "sport": "foot",
+      "competition": "Liga",
+      "match": "Alavés – Elche",
+      "pari": "Victoire Alavés",
+      "cote": 1.75,
+      "coteMini": 1.68,
+      "confiance": 3,
+      "mise": 1,
+      "analyse": "Elche n'a gagné aucun de ses 5 derniers matchs. Alavés à domicile, cote de 1.75 chez William Hill.",
+      "statut": "en_attente",
+      "fiche": {
+        "score": "2-1",
+        "scoresAlt": [
+          "1-0",
+          "1-1"
+        ],
+        "buts": {
+          "attendus": "2,4",
+          "plus25": 45,
+          "btts": 48
+        },
+        "corners": {
+          "attendus": "9",
+          "info": "Estimation : Alavés pousse à domicile."
+        },
+        "cartons": {
+          "attendus": "5",
+          "info": "La Liga est le championnat le plus sanctionné en cartons."
+        },
+        "autres": [
+          "Plus de 4,5 cartons (~1.80)"
+        ]
+      }
+    },
+    {
+      "id": "2026-12-20-get-lev",
+      "date": "2026-12-20T18:30:00+01:00",
+      "sport": "foot",
+      "competition": "Liga",
+      "match": "Getafe – Levante",
+      "pari": "Getafe (remboursé si nul)",
+      "cote": 1.67,
+      "coteMini": 1.6,
+      "confiance": 2,
+      "mise": 1,
+      "analyse": "Levante n'a gagné aucun de ses 5 derniers matchs (2 nuls, 3 défaites). Getafe est 18e mais à domicile, avec 3 absents. Le marché « remboursé si nul » protège en cas de match nul.",
+      "statut": "en_attente",
+      "fiche": {
+        "score": "1-0",
+        "scoresAlt": [
+          "0-0",
+          "1-1"
+        ],
+        "buts": {
+          "attendus": "1,9",
+          "plus25": 30,
+          "btts": 38
+        },
+        "corners": {
+          "attendus": "8",
+          "info": "Match fermé : peu de corners attendus."
+        },
+        "cartons": {
+          "attendus": "5 à 6",
+          "info": "Getafe est historiquement l'une des équipes les plus averties d'Europe."
+        },
+        "autres": [
+          "Moins de 2,5 buts (~1.50)",
+          "Plus de 4,5 cartons (~1.60)"
+        ]
+      }
+    },
+    {
+      "id": "2026-12-20-s04-bmg",
+      "date": "2026-12-20T19:30:00+01:00",
+      "sport": "foot",
+      "competition": "Bundesliga",
+      "match": "Schalke – Mönchengladbach",
+      "pari": "Victoire Schalke",
+      "cote": 1.95,
+      "coteMini": 1.85,
+      "confiance": 2,
+      "mise": 1,
+      "analyse": "Gladbach est dernier avec 6 points et la pire défense du championnat (34 buts encaissés en 18 buts marqués). Ambiance très chaude à Gelsenkirchen. Cote estimée, peu de données sur la forme de Schalke.",
+      "statut": "en_attente",
+      "fiche": {
+        "score": "2-1",
+        "scoresAlt": [
+          "2-0",
+          "3-1"
+        ],
+        "buts": {
+          "attendus": "3,0",
+          "plus25": 60,
+          "btts": 55
+        },
+        "corners": {
+          "attendus": "10",
+          "info": "Gladbach subit beaucoup : avantage Schalke sur les corners."
+        },
+        "cartons": {
+          "attendus": "4",
+          "info": "Match sous pression pour les deux équipes."
+        },
+        "autres": [
+          "Plus de 2,5 buts (~1.70)",
+          "Schalke plus de 1,5 but (~2.10)"
+        ]
+      }
+    },
+    {
+      "id": "2026-12-20-ata-nap",
+      "date": "2026-12-20T20:45:00+01:00",
+      "sport": "foot",
+      "competition": "Serie A",
+      "match": "Atalanta – Napoli",
+      "pari": "Les deux équipes marquent : Oui",
+      "cote": 1.72,
+      "coteMini": 1.65,
+      "confiance": 3,
+      "mise": 1,
+      "analyse": "Match à pile ou face (Atalanta ~6/4, Napoli ~8/5). Les deux attaquent et les modèles voient du 1-1 ou du 2-2. Plus sûr de jouer un but de chaque côté que le vainqueur.",
+      "statut": "en_attente",
+      "fiche": {
+        "score": "1-1",
+        "scoresAlt": [
+          "2-2",
+          "2-1"
+        ],
+        "buts": {
+          "attendus": "2,8",
+          "plus25": 55,
+          "btts": 60
+        },
+        "corners": {
+          "attendus": "9 à 11",
+          "info": "Plus de 7,5 corners à 82 % selon un modèle : l'Atalanta centre énormément."
+        },
+        "cartons": {
+          "attendus": "4 à 5",
+          "info": "Gros choc au sommet : intensité et duels."
+        },
+        "autres": [
+          "Plus de 8,5 corners (~1.65)",
+          "Atalanta plus de 1,5 but (~2.40)"
+        ]
+      }
     }
   ]
 }

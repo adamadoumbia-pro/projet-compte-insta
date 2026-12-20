@@ -55,6 +55,12 @@
   .b-perdu,.b-demi_perdu{background:#2d1517;color:var(--bad)}
   .b-rembourse{background:#2a2414;color:var(--warn)}
   .empty{color:var(--muted);text-align:center;padding:20px}
+  .fiche{display:grid;grid-template-columns:repeat(2,1fr);gap:6px;margin-top:12px}
+  .fiche div{background:#0f141a;border:1px solid var(--line);border-radius:8px;padding:7px 9px;font-size:13px}
+  .fiche span{display:block;color:var(--muted);font-size:11px;text-transform:uppercase;letter-spacing:.4px}
+  .fiche b{font-size:14px}
+  .fiche small{display:block;color:#c9d1d9;margin-top:2px}
+  .fiche .full{grid-column:1/-1}
   footer{margin-top:30px;color:var(--muted);font-size:12px;border-top:1px solid var(--line);padding-top:14px}
   @media (max-width:560px){.stats{grid-template-columns:repeat(2,1fr)}}
 </style>
@@ -143,13 +149,27 @@ function card(p, bank){
     <div class="row">
       <div class="kv"><span>Cote</span><b>${p.cote.toFixed(2)}</b></div>
       <div class="kv"><span>Cote mini</span><b>${(p.coteMini||p.cote).toFixed(2)}</b></div>
-      <div class="kv"><span>Mise</span><b>${p.mise} % · ${euros(miseE)}</b></div>
+      <div class="kv"><span>Mise</span><b>${p.mise ? p.mise+" % · "+euros(miseE) : "Pas de mise"}</b></div>
       <div class="kv"><span>Confiance</span><b class="stars">${stars}</b></div>
       ${res}
       <span class="badge b-${p.statut}">${STATUTS[p.statut]||p.statut}</span>
     </div>
+    ${fiche(p.fiche)}
     <details><summary>Analyse</summary><p>${esc(p.analyse)}</p></details>
   </div>`;
+}
+
+// Fiche détaillée (foot) : score, buts, corners, cartons
+function fiche(f){
+  if (!f) return "";
+  const box = (titre, val, sous, full) => `<div${full?' class="full"':''}><span>${titre}</span><b>${esc(val)}</b>${sous?`<small>${esc(sous)}</small>`:""}</div>`;
+  let h = box("Score probable", f.score, f.scoresAlt ? "Sinon : " + f.scoresAlt.join(", ") : "");
+  if (f.buts) h += box("Buts attendus", f.buts.attendus, `+2,5 buts : ${f.buts.plus25} % · Les 2 marquent : ${f.buts.btts} %`);
+  if (f.corners) h += box("Corners attendus", f.corners.attendus, f.corners.info);
+  if (f.cartons) h += box("Cartons attendus", f.cartons.attendus, f.cartons.info);
+  if (f.buteurs) h += box("Buteur à surveiller", f.buteurs, "", true);
+  if (f.autres && f.autres.length) h += box("Autres paris jouables", f.autres.join(" · "), "", true);
+  return `<div class="fiche">${h}</div>`;
 }
 
 function render(){
