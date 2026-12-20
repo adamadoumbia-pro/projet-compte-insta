@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Pronos – Foot · NBA · NHL</title>
+<style>
+  :root{
+    --bg:#0d1117; --card:#161b22; --line:#262d36; --txt:#e6edf3; --muted:#8b949e;
+    --accent:#3fb950; --warn:#d29922; --bad:#f85149; --blue:#58a6ff;
+  }
+  *{box-sizing:border-box}
+  body{margin:0;background:var(--bg);color:var(--txt);font:15px/1.45 system-ui,-apple-system,Segoe UI,Roboto,sans-serif}
+  .wrap{max-width:860px;margin:0 auto;padding:16px}
+  header{display:flex;flex-wrap:wrap;align-items:flex-end;justify-content:space-between;gap:12px;margin-bottom:16px}
+  h1{margin:0;font-size:22px;letter-spacing:.2px}
+  .sub{color:var(--muted);font-size:13px}
+  .bank{display:flex;align-items:center;gap:8px;background:var(--card);border:1px solid var(--line);border-radius:10px;padding:8px 12px}
+  .bank input{width:90px;background:transparent;border:0;border-bottom:1px solid var(--line);color:var(--txt);font-size:16px;font-weight:600;text-align:right}
+  .bank input:focus{outline:none;border-color:var(--blue)}
+  .stats{display:grid;grid-template-columns:repeat(4,1fr);gap:8px;margin-bottom:16px}
+  .stat{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:10px 12px}
+  .stat b{display:block;font-size:20px}
+  .stat span{color:var(--muted);font-size:12px}
+  .pos{color:var(--accent)} .neg{color:var(--bad)}
+  .note{background:#1c2128;border-left:3px solid var(--warn);padding:10px 12px;border-radius:6px;color:#c9d1d9;font-size:13px;margin-bottom:16px}
+  .tabs{display:flex;gap:6px;flex-wrap:wrap;margin-bottom:12px}
+  .tabs button{background:var(--card);color:var(--muted);border:1px solid var(--line);border-radius:999px;padding:6px 14px;font-size:14px;cursor:pointer}
+  .tabs button.on{background:var(--txt);color:var(--bg);border-color:var(--txt)}
+  h2{font-size:15px;color:var(--muted);text-transform:uppercase;letter-spacing:.8px;margin:22px 0 10px}
+  .card{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:14px;margin-bottom:10px}
+  .top{display:flex;justify-content:space-between;gap:8px;font-size:12px;color:var(--muted)}
+  .tag{font-weight:600;text-transform:uppercase;letter-spacing:.5px}
+  .tag.foot{color:var(--accent)} .tag.nba{color:#f0883e} .tag.nhl{color:var(--blue)} .tag.combine{color:#bc8cff}
+  .match{font-size:17px;font-weight:600;margin:6px 0 2px}
+  .pari{font-size:15px}
+  .row{display:flex;flex-wrap:wrap;gap:16px;margin-top:10px;align-items:center}
+  .kv span{display:block;color:var(--muted);font-size:11px;text-transform:uppercase;letter-spacing:.5px}
+  .kv b{font-size:16px}
+  .stars{color:var(--warn);letter-spacing:1px}
+  .stars i{color:var(--line);font-style:normal}
+  details{margin-top:10px;color:#c9d1d9;font-size:14px}
+  summary{cursor:pointer;color:var(--blue);font-size:13px}
+  .badge{margin-left:auto;padding:3px 10px;border-radius:999px;font-size:12px;font-weight:600}
+  .b-en_attente{background:#1f2a37;color:var(--blue)}
+  .b-gagne,.b-demi_gagne{background:#12261a;color:var(--accent)}
+  .b-perdu,.b-demi_perdu{background:#2d1517;color:var(--bad)}
+  .b-rembourse{background:#2a2414;color:var(--warn)}
+  .empty{color:var(--muted);text-align:center;padding:20px}
+  footer{margin-top:30px;color:var(--muted);font-size:12px;border-top:1px solid var(--line);padding-top:14px}
+  @media (max-width:560px){.stats{grid-template-columns:repeat(2,1fr)}}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <div>
+      <h1>Pronos Foot · NBA · NHL</h1>
+      <div class="sub" id="maj">Chargement…</div>
+    </div>
+    <label class="bank">Bankroll <input id="bankroll" type="number" min="0" step="10" inputmode="decimal"> €</label>
+  </header>
+
+  <div class="stats">
+    <div class="stat"><b id="s-n">–</b><span>Paris terminés</span></div>
+    <div class="stat"><b id="s-wr">–</b><span>Réussite</span></div>
+    <div class="stat"><b id="s-profit">–</b><span>Bénéfice</span></div>
+    <div class="stat"><b id="s-roi">–</b><span>ROI</span></div>
+  </div>
+
+  <div class="note" id="note" hidden></div>
+
+  <div class="tabs" id="tabs">
+    <button data-f="tous" class="on">Tous</button>
+    <button data-f="foot">Foot</button>
+    <button data-f="nba">NBA</button>
+    <button data-f="nhl">NHL</button>
+    <button data-f="combine">Combinés</button>
+  </div>
+
+  <h2>À jouer</h2>
+  <div id="avenir"></div>
+  <h2>Historique</h2>
+  <div id="histo"></div>
+
+  <footer>
+    <p><b>Comment lire :</b> la <b>mise</b> est un % de ta bankroll (1 % = petite confiance, 2 % = forte). Ne dépasse jamais 3 % sur un pari.
+      La <b>cote mini</b> est le seuil en dessous duquel le pari ne vaut plus le coup.</p>
+    <p>Ces pronostics sont des analyses, pas des certitudes : aucun pronostiqueur ne gagne à chaque fois, et même un bon pronostiqueur
+      peut enchaîner plusieurs pertes. Ne mise que de l'argent que tu peux te permettre de perdre. Jeu interdit aux mineurs.
+      Besoin d'aide : Joueurs Info Service, 09 74 75 13 13 (appel non surtaxé).</p>
+  </footer>
+</div>
+
+<script>
+const LABELS = {foot:"Foot",nba:"NBA",nhl:"NHL",combine:"Combiné"};
+const STATUTS = {en_attente:"En attente",gagne:"Gagné",perdu:"Perdu",rembourse:"Remboursé",demi_gagne:"½ gagné",demi_perdu:"½ perdu"};
+let data = null, filtre = "tous";
+const bankInput = document.getElementById("bankroll");
+bankInput.value = localStorage.getItem("bankroll") || "100";
+bankInput.addEventListener("input", () => { localStorage.setItem("bankroll", bankInput.value); render(); });
+
+document.getElementById("tabs").addEventListener("click", e => {
+  const b = e.target.closest("button"); if (!b) return;
+  filtre = b.dataset.f;
+  document.querySelectorAll("#tabs button").forEach(x => x.classList.toggle("on", x === b));
+  render();
+});
+
+const fmtDate = iso => new Date(iso).toLocaleString("fr-FR",{weekday:"short",day:"numeric",month:"short",hour:"2-digit",minute:"2-digit",timeZone:"Europe/Paris"});
+const euros = v => v.toLocaleString("fr-FR",{style:"currency",currency:"EUR",maximumFractionDigits:2});
+const esc = s => String(s).replace(/[&<>"]/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+
+// Gain en "% de bankroll" pour un prono terminé
+function gain(p){
+  switch(p.statut){
+    case "gagne": return p.mise*(p.cote-1);
+    case "demi_gagne": return p.mise*(p.cote-1)/2;
+    case "perdu": return -p.mise;
+    case "demi_perdu": return -p.mise/2;
+    default: return 0;
+  }
+}
+
+function card(p, bank){
+  const stars = "★".repeat(p.confiance) + "<i>" + "★".repeat(5-p.confiance) + "</i>";
+  const miseE = bank * p.mise / 100;
+  const g = gain(p);
+  const res = p.statut === "en_attente" ? "" :
+    `<div class="kv"><span>Résultat</span><b class="${g>=0?"pos":"neg"}">${g>=0?"+":""}${euros(bank*g/100)}</b></div>`;
+  return `<div class="card">
+    <div class="top"><span class="tag ${p.sport}">${LABELS[p.sport]||p.sport} · ${esc(p.competition)}</span><span>${fmtDate(p.date)}</span></div>
+    <div class="match">${esc(p.match)}</div>
+    <div class="pari">👉 ${esc(p.pari)}</div>
+    <div class="row">
+      <div class="kv"><span>Cote</span><b>${p.cote.toFixed(2)}</b></div>
+      <div class="kv"><span>Cote mini</span><b>${(p.coteMini||p.cote).toFixed(2)}</b></div>
+      <div class="kv"><span>Mise</span><b>${p.mise} % · ${euros(miseE)}</b></div>
+      <div class="kv"><span>Confiance</span><b class="stars">${stars}</b></div>
+      ${res}
+      <span class="badge b-${p.statut}">${STATUTS[p.statut]||p.statut}</span>
+    </div>
+    <details><summary>Analyse</summary><p>${esc(p.analyse)}</p></details>
+  </div>`;
+}
+
+function render(){
+  if (!data) return;
+  const bank = Math.max(0, parseFloat(bankInput.value) || 0);
+  const list = data.pronos.filter(p => filtre === "tous" || p.sport === filtre);
+  const avenir = list.filter(p => p.statut === "en_attente").sort((a,b) => a.date.localeCompare(b.date));
+  const histo = list.filter(p => p.statut !== "en_attente").sort((a,b) => b.date.localeCompare(a.date));
+  document.getElementById("avenir").innerHTML = avenir.map(p => card(p,bank)).join("") || '<div class="empty">Aucun prono en attente. Demande une mise à jour !</div>';
+  document.getElementById("histo").innerHTML = histo.map(p => card(p,bank)).join("") || '<div class="empty">Pas encore de résultats.</div>';
+
+  // Bilan (sur le filtre en cours)
+  const fini = histo.filter(p => p.statut !== "rembourse");
+  const gagnes = fini.filter(p => p.statut === "gagne" || p.statut === "demi_gagne").length;
+  const profit = histo.reduce((s,p) => s + gain(p), 0);
+  const mises = histo.reduce((s,p) => s + p.mise, 0);
+  document.getElementById("s-n").textContent = histo.length;
+  document.getElementById("s-wr").textContent = fini.length ? Math.round(100*gagnes/fini.length) + " %" : "–";
+  const sp = document.getElementById("s-profit");
+  sp.textContent = histo.length ? (profit>=0?"+":"") + euros(bank*profit/100) : "–";
+  sp.className = profit > 0 ? "pos" : profit < 0 ? "neg" : "";
+  const sr = document.getElementById("s-roi");
+  sr.textContent = mises ? (profit>=0?"+":"") + (100*profit/mises).toFixed(1) + " %" : "–";
+  sr.className = profit > 0 ? "pos" : profit < 0 ? "neg" : "";
+}
+
+fetch("pronos.json?v=" + Date.now())
+  .then(r => r.json())
+  .then(d => {
+    data = d;
+    document.getElementById("maj").textContent = "Mis à jour le " + fmtDate(d.maj);
+    if (d.note){ const n = document.getElementById("note"); n.textContent = "⚠️ " + d.note; n.hidden = false; }
+    render();
+  })
+  .catch(() => { document.getElementById("maj").textContent = "Impossible de charger les pronostics."; });
+</script>
+</body>
+</html>
