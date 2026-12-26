@@ -61,6 +61,9 @@
   .fiche b{font-size:14px}
   .fiche small{display:block;color:#c9d1d9;margin-top:2px}
   .fiche .full{grid-column:1/-1}
+  .joueur{display:flex;justify-content:space-between;gap:8px;padding:6px 0;border-top:1px solid var(--line)}
+  .joueur:first-of-type{border-top:0}
+  .joueur em{font-style:normal;color:var(--accent);font-weight:700;white-space:nowrap}
   footer{margin-top:30px;color:var(--muted);font-size:12px;border-top:1px solid var(--line);padding-top:14px}
   @media (max-width:560px){.stats{grid-template-columns:repeat(2,1fr)}}
 </style>
@@ -167,7 +170,13 @@ function fiche(f){
   if (f.buts) h += box("Buts attendus", f.buts.attendus, `+2,5 buts : ${f.buts.plus25} % · Les 2 marquent : ${f.buts.btts} %`);
   if (f.corners) h += box("Corners attendus", f.corners.attendus, f.corners.info);
   if (f.cartons) h += box("Cartons attendus", f.cartons.attendus, f.cartons.info);
-  if (f.buteurs) h += box("Buteur à surveiller", f.buteurs, "", true);
+  if (f.joueurs && f.joueurs.length) {
+    h += `<div class="full"><span>⭐ Joueurs décisifs</span>${f.joueurs.map(j => `<div class="joueur">
+      <div><b>${esc(j.nom)}</b> <small style="display:inline;color:var(--muted)">${esc(j.equipe||"")}</small>
+      <small>${esc(j.pari)}${j.raison ? " · " + esc(j.raison) : ""}</small></div>
+      <em>${j.cote ? Number(j.cote).toFixed(2) : ""}</em></div>`).join("")}
+      <small style="color:var(--muted)">Paris joueurs = gros écarts de résultat : 0,5 % de bankroll max par joueur.</small></div>`;
+  } else if (f.buteurs) h += box("Buteur à surveiller", f.buteurs, "", true);
   if (f.autres && f.autres.length) h += box("Autres paris jouables", f.autres.join(" · "), "", true);
   return `<div class="fiche">${h}</div>`;
 }

@@ -48,11 +48,24 @@ Pour chaque match :
      "buts": { "attendus": "2,6", "plus25": 52, "btts": 55 },
      "corners": { "attendus": "9 à 10", "info": "fait chiffré" },
      "cartons": { "attendus": "4", "info": "arbitre et moyenne si connus" },
-     "buteurs": "seulement si un joueur est confirmé titulaire et en forme",
+     "joueurs": [
+       { "nom": "Prénom Nom", "equipe": "Arsenal", "pari": "Buteur (à tout moment)", "cote": 2.40,
+         "raison": "6 buts sur ses 8 derniers matchs, tireur de penalty" }
+     ],
      "autres": ["Plus de 2,5 buts (~1.70)"]
    }
    ```
-   Ne mets `buteurs` que si une source récente le confirme. Sinon, omets le champ : pas de noms inventés.
+   **Joueurs décisifs** (`joueurs`) : la priorité de l'utilisateur pour le foot. Mets 1 à 3 joueurs par match, quand c'est possible.
+   - Types de paris : « Buteur (à tout moment) », « Décisif : but ou passe décisive », « Plus de 0,5 / 1,5 tir cadré »,
+     « Passeur décisif ». Choisis celui qui a le plus de valeur pour chaque joueur.
+   - Conditions, toutes obligatoires :
+     - le joueur est **dans l'effectif actuel** du club, d'après une source de cette saison ;
+     - il n'est **ni blessé ni suspendu**, et sa titularisation est probable (compo probable d'un média fiable) ;
+     - une **stat récente chiffrée** justifie le choix dans `raison` : buts ou passes sur les X derniers matchs, tirs par match,
+       penalties, coups de pied arrêtés, adversaire faible défensivement.
+   - `cote` : celle relevée chez un bookmaker. Si elle est estimée, écris « cote estimée » dans `raison`.
+   - Si tu ne trouves aucun joueur qui remplit toutes ces conditions, omets `joueurs`. **Ne jamais inventer un nom ou une stat.**
+   - Un pari joueur n'est jamais le pari principal sauf valeur exceptionnelle, et il est limité à 0,5 % de mise.
 5. Optionnel : un combiné de 2 ou 3 favoris solides, `"sport": "combine"`, mise de 1 au maximum.
 6. Une cote estimée, et non relevée chez un bookmaker, doit être signalée par « Cote estimée » dans l'analyse.
 
