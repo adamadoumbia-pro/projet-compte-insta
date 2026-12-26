@@ -157,6 +157,7 @@ function card(p, bank){
     <div class="top"><span class="tag ${p.sport}">${LABELS[p.sport]||p.sport} · ${esc(p.competition)}</span><span>${fmtDate(p.date)}</span></div>
     <div class="match">${esc(p.match)}</div>
     <div class="pari">👉 ${esc(p.pari)}</div>
+    ${p.resultat ? `<div class="sub" style="margin-top:4px">Score final : <b style="color:var(--txt)">${esc(p.resultat)}</b></div>` : ""}
     <div class="row">
       <div class="kv"><span>Cote</span><b>${p.cote.toFixed(2)}</b></div>
       <div class="kv"><span>Cote mini</span><b>${(p.coteMini||p.cote).toFixed(2)}</b></div>

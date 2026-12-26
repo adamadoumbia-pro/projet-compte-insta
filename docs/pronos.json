@@ -1,6 +1,6 @@
 {
-  "maj": "2026-12-20T13:45:00+01:00",
-  "note": "Nouveau : fiche complète pour chaque match de foot des 5 grands championnats (score, buts, corners, cartons). Pas de Ligue 1 avant le 3 janvier (trêve). Les cotes marquées ~ sont estimées : vérifie chez ton bookmaker et ne joue pas sous la 'cote mini'.",
+  "maj": "2026-12-26T13:55:00+01:00",
+  "note": "Boxing Day : 6 matchs de Premier League à venir (Villa–Leeds déjà commencé). NHL en pause de Noël. Heures NBA approximatives. Vérifie les cotes chez ton bookmaker et ne joue pas sous la 'cote mini'.",
   "pronos": [
     {
       "id": "2026-12-20-bri-ips",
@@ -14,7 +14,7 @@
       "confiance": 4,
       "mise": 2,
       "analyse": "Ipswich (18e) n'a plus gagné depuis octobre. Brighton à domicile, gros écart de niveau, tous les modèles donnent ~75 % de victoire locale.",
-      "statut": "en_attente",
+      "statut": "gagne",
       "fiche": {
         "score": "2-0",
         "scoresAlt": [
@@ -39,7 +39,8 @@
           "Ipswich ne marque pas (~1.90)",
           "Plus de 3,5 cartons (~1.62)"
         ]
-      }
+      },
+      "resultat": "4-0"
     },
     {
       "id": "2026-12-20-ars-mun",
@@ -53,7 +54,7 @@
       "confiance": 4,
       "mise": 2,
       "analyse": "Arsenal (34 pts, 1 seule défaite) quasi imbattable à l'Emirates. Leurs difficultés sont à l'extérieur, pas à domicile. United irrégulier.",
-      "statut": "en_attente",
+      "statut": "gagne",
       "fiche": {
         "score": "2-0",
         "scoresAlt": [
@@ -77,7 +78,8 @@
           "Arsenal gagne sans encaisser (~2.40)",
           "Plus de 3,5 cartons (~1.70)"
         ]
-      }
+      },
+      "resultat": "3-2"
     },
     {
       "id": "2026-12-20-nfo-eve",
@@ -91,7 +93,7 @@
       "confiance": 3,
       "mise": 1,
       "analyse": "Deux équipes prudentes, bloc bas. Plusieurs modèles projettent 0-0 ou 1-0. Match fermé attendu.",
-      "statut": "en_attente",
+      "statut": "perdu",
       "fiche": {
         "score": "1-0",
         "scoresAlt": [
@@ -114,7 +116,8 @@
         "autres": [
           "Match nul ou Forest (1X) (~1.40)"
         ]
-      }
+      },
+      "resultat": "2-1"
     },
     {
       "id": "2026-12-20-dep-rma",
@@ -128,7 +131,7 @@
       "confiance": 3,
       "mise": 1.5,
       "analyse": "Real donné à ~72 % de victoire. La victoire sèche paie trop peu : le handicap -1,75 rapporte plus (moitié gagnée si le Real gagne de 2 buts).",
-      "statut": "en_attente",
+      "statut": "gagne",
       "fiche": {
         "score": "0-2",
         "scoresAlt": [
@@ -152,7 +155,8 @@
           "Real Madrid gagne (~1.40)",
           "Real plus de 1,5 but (~1.55)"
         ]
-      }
+      },
+      "resultat": "0-3"
     },
     {
       "id": "2026-12-20-fcu-hof",
@@ -166,7 +170,7 @@
       "confiance": 3,
       "mise": 1,
       "analyse": "Union Berlin en pleine glissade. Hoffenheim estimé à 54 % de victoire, seulement 21 % pour Union. La double chance couvre le nul. Cote indicative, à vérifier.",
-      "statut": "en_attente",
+      "statut": "gagne",
       "fiche": {
         "score": "0-2",
         "scoresAlt": [
@@ -190,7 +194,8 @@
           "Hoffenheim gagne (~2.00)",
           "Union a perdu 1-2 lors de ses 3 derniers matchs : score exact 1-2 (~9.00), juste pour le fun"
         ]
-      }
+      },
+      "resultat": "1-5"
     },
     {
       "id": "2026-12-20-sas-nop",
@@ -204,7 +209,8 @@
       "confiance": 4,
       "mise": 2,
       "analyse": "Gros écart de niveau, Spurs à -422. Cote faible mais très sûre : bonne base de combiné.",
-      "statut": "en_attente"
+      "statut": "gagne",
+      "resultat": "Spurs 109-96"
     },
     {
       "id": "2026-12-20-det-bos",
@@ -218,7 +224,8 @@
       "confiance": 3,
       "mise": 1.5,
       "analyse": "Boston nettement favori (-266). Total bas (212,5) : match défensif où l'expérience des Celtics pèse.",
-      "statut": "en_attente"
+      "statut": "gagne",
+      "resultat": "Celtics 118-115"
     },
     {
       "id": "2026-12-20-uta-cle",
@@ -232,7 +239,8 @@
       "confiance": 3,
       "mise": 1.5,
       "analyse": "Le modèle projette Cavs +6 (116-122), mais le Jazz est faible en défense et Cleveland creuse souvent l'écart en fin de match. Value modérée.",
-      "statut": "en_attente"
+      "statut": "perdu",
+      "resultat": "Cavaliers 119-115 (écart 4)"
     },
     {
       "id": "2026-12-20-phx-mem",
@@ -246,7 +254,8 @@
       "confiance": 3,
       "mise": 1,
       "analyse": "Modèle à 65 % pour Memphis (projection 109-114). Cote un peu sous la valeur estimée : petite mise.",
-      "statut": "en_attente"
+      "statut": "perdu",
+      "resultat": "Suns 105-96"
     },
     {
       "id": "2026-12-20-ott-chi",
@@ -260,7 +269,8 @@
       "confiance": 3,
       "mise": 1.5,
       "analyse": "Ullmark dans les cages d'Ottawa, attaque de Chicago en surrégime qui devrait ralentir. Match en terrain neutre, souvent plus fermé.",
-      "statut": "en_attente"
+      "statut": "perdu",
+      "resultat": "Senators 5-2 (7 buts)"
     },
     {
       "id": "2026-12-20-edm-ana",
@@ -274,7 +284,8 @@
       "confiance": 3,
       "mise": 1.5,
       "analyse": "Edmonton à domicile face à une équipe d'Anaheim encore jeune. Prendre le marché 'vainqueur du match' (prolongation et TAB inclus), pas le 1N2 temps réglementaire.",
-      "statut": "en_attente"
+      "statut": "gagne",
+      "resultat": "Oilers 3-2"
     },
     {
       "id": "2026-12-20-njd-nsh",
@@ -288,7 +299,8 @@
       "confiance": 3,
       "mise": 1,
       "analyse": "Projection 4-2 pour New Jersey. Nashville irrégulier à l'extérieur.",
-      "statut": "en_attente"
+      "statut": "perdu",
+      "resultat": "Predators 3-2"
     },
     {
       "id": "2026-12-20-combi",
@@ -302,7 +314,8 @@
       "confiance": 3,
       "mise": 1,
       "analyse": "Les 3 favoris les plus solides du jour. Un seul raté = tout perdu, donc mise limitée à 1 %.",
-      "statut": "en_attente"
+      "statut": "gagne",
+      "resultat": "Brighton 4-0, Arsenal 3-2, Spurs 109-96"
     },
     {
       "id": "2026-12-21-che-avl",
@@ -316,7 +329,7 @@
       "confiance": 3,
       "mise": 1.5,
       "analyse": "Chelsea a encaissé 3 buts ou plus dans 3 de ses 6 derniers matchs, avec une défense décimée (James, Hato, Anselmino absents). Villa prend des points depuis 11 matchs d'affilée et marque régulièrement. Les modèles voient du 2-1 ou 2-2. Le vainqueur est trop incertain, les buts des deux côtés le sont beaucoup moins.",
-      "statut": "en_attente",
+      "statut": "perdu",
       "fiche": {
         "score": "2-1",
         "scoresAlt": [
@@ -340,7 +353,8 @@
           "Plus de 2,5 buts (~1.58)",
           "Villa ou nul (X2) (~1.80)"
         ]
-      }
+      },
+      "resultat": "0-2"
     },
     {
       "id": "2026-12-21-cha-phi",
@@ -354,7 +368,8 @@
       "confiance": 3,
       "mise": 1,
       "analyse": "Philadelphie donné à ~70 % par le marché. Probabilité relevée le 18/12 : vérifie la liste des blessés (Embiid) avant de jouer. S'il est forfait, passe ton tour.",
-      "statut": "en_attente"
+      "statut": "perdu",
+      "resultat": "Hornets 107-96 (Embiid absent)"
     },
     {
       "id": "2026-12-21-lal-ind",
@@ -368,7 +383,8 @@
       "confiance": 3,
       "mise": 1.5,
       "analyse": "Lakers favoris à ~73 % à domicile. Les Pacers jouent la veille au soir chez les Clippers (back-to-back) : fatigue côté Indiana.",
-      "statut": "en_attente"
+      "statut": "gagne",
+      "resultat": "Lakers 109-108"
     },
     {
       "id": "2026-12-21-van-uta",
@@ -382,7 +398,8 @@
       "confiance": 2,
       "mise": 1,
       "analyse": "Tendance très marquée : le 'plus' est passé lors des 7 derniers matchs des Canucks favoris à domicile et lors des 6 derniers du Mammoth outsider à l'extérieur. Petite mise : les séries finissent toujours par s'arrêter.",
-      "statut": "en_attente"
+      "statut": "rembourse",
+      "resultat": "Canucks 5-1 (6 buts pile)"
     },
     {
       "id": "2026-12-20-ray-mal",
@@ -396,7 +413,7 @@
       "confiance": 2,
       "mise": 1,
       "analyse": "Rayo est très solide à Vallecas, son terrain petit et bruyant. Cote estimée : vérifie-la. Peu de données sur Málaga cette saison, d'où une confiance limitée.",
-      "statut": "en_attente",
+      "statut": "gagne",
       "fiche": {
         "score": "1-0",
         "scoresAlt": [
@@ -419,7 +436,8 @@
         "autres": [
           "Plus de 4,5 cartons (~1.80)"
         ]
-      }
+      },
+      "resultat": "3-2"
     },
     {
       "id": "2026-12-20-sun-cry",
@@ -433,7 +451,7 @@
       "confiance": 3,
       "mise": 1,
       "analyse": "Palace est l'équipe qui obtient le moins de corners de toute la Premier League (45 en 15 matchs). Avec Sunderland à domicile, ce marché est plus sûr que le vainqueur du match.",
-      "statut": "en_attente",
+      "statut": "rembourse",
       "fiche": {
         "score": "1-1",
         "scoresAlt": [
@@ -457,7 +475,8 @@
           "Plus de 4,5 cartons (~2.20)",
           "Nul (~3.30)"
         ]
-      }
+      },
+      "resultat": "2-2 (nombre de corners non confirmé)"
     },
     {
       "id": "2026-12-20-tor-cag",
@@ -471,7 +490,7 @@
       "confiance": 3,
       "mise": 1,
       "analyse": "Cagliari obtient en moyenne 4,4 corners lors de ses 5 derniers matchs à l'extérieur. Les 9 derniers matchs du Torino ont tous dépassé 3,5 corners au total.",
-      "statut": "en_attente",
+      "statut": "rembourse",
       "fiche": {
         "score": "2-1",
         "scoresAlt": [
@@ -494,7 +513,8 @@
         "autres": [
           "Torino plus de 1,5 but (~2.60)"
         ]
-      }
+      },
+      "resultat": "1-0 (corners introuvables)"
     },
     {
       "id": "2026-12-20-ven-mon",
@@ -508,7 +528,7 @@
       "confiance": 2,
       "mise": 0.5,
       "analyse": "Match très équilibré : 41 % Venezia, 29 % nul, 30 % Monza selon un modèle. Le vainqueur est trop incertain, je préfère un but de chaque côté. Petite mise.",
-      "statut": "en_attente",
+      "statut": "gagne",
       "fiche": {
         "score": "1-1",
         "scoresAlt": [
@@ -531,7 +551,8 @@
         "autres": [
           "Plus de 7,5 corners (~1.45)"
         ]
-      }
+      },
+      "resultat": "1-2"
     },
     {
       "id": "2026-12-20-scf-vfb",
@@ -545,7 +566,7 @@
       "confiance": 2,
       "mise": 1,
       "analyse": "Freiburg est très fort à domicile et Stuttgart peine à l'extérieur. Mais Stuttgart a gagné 5 des 7 derniers face-à-face, d'où une mise réduite. Cote estimée.",
-      "statut": "en_attente",
+      "statut": "gagne",
       "fiche": {
         "score": "2-1",
         "scoresAlt": [
@@ -569,7 +590,8 @@
           "Plus de 2,5 buts (~1.65)",
           "Les deux équipes marquent (~1.65)"
         ]
-      }
+      },
+      "resultat": "2-1"
     },
     {
       "id": "2026-12-20-cel-atm",
@@ -583,7 +605,7 @@
       "confiance": 3,
       "mise": 1.5,
       "analyse": "Celta est juste au-dessus de la zone de relégation et reste sur une série sans victoire. La cote de l'Atlético paraît généreuse pour l'écart de niveau.",
-      "statut": "en_attente",
+      "statut": "gagne",
       "fiche": {
         "score": "0-2",
         "scoresAlt": [
@@ -607,7 +629,8 @@
           "Atlético gagne sans encaisser (~3.40)",
           "Plus de 4,5 cartons (~1.70)"
         ]
-      }
+      },
+      "resultat": "0-2"
     },
     {
       "id": "2026-12-20-gen-udi",
@@ -621,7 +644,7 @@
       "confiance": 2,
       "mise": 1,
       "analyse": "Genoa est solide à domicile au Marassi. Un modèle projette 2-0, mais Udinese est accrocheur. Cote estimée.",
-      "statut": "en_attente",
+      "statut": "perdu",
       "fiche": {
         "score": "1-0",
         "scoresAlt": [
@@ -645,7 +668,8 @@
           "Genoa ou nul (1X) (~1.40)",
           "Moins de 2,5 buts (~1.60)"
         ]
-      }
+      },
+      "resultat": "0-2"
     },
     {
       "id": "2026-12-20-ala-elc",
@@ -659,7 +683,7 @@
       "confiance": 3,
       "mise": 1,
       "analyse": "Elche n'a gagné aucun de ses 5 derniers matchs. Alavés à domicile, cote de 1.75 chez William Hill.",
-      "statut": "en_attente",
+      "statut": "gagne",
       "fiche": {
         "score": "2-1",
         "scoresAlt": [
@@ -682,7 +706,8 @@
         "autres": [
           "Plus de 4,5 cartons (~1.80)"
         ]
-      }
+      },
+      "resultat": "2-0"
     },
     {
       "id": "2026-12-20-get-lev",
@@ -696,7 +721,7 @@
       "confiance": 2,
       "mise": 1,
       "analyse": "Levante n'a gagné aucun de ses 5 derniers matchs (2 nuls, 3 défaites). Getafe est 18e mais à domicile, avec 3 absents. Le marché « remboursé si nul » protège en cas de match nul.",
-      "statut": "en_attente",
+      "statut": "gagne",
       "fiche": {
         "score": "1-0",
         "scoresAlt": [
@@ -720,7 +745,8 @@
           "Moins de 2,5 buts (~1.50)",
           "Plus de 4,5 cartons (~1.60)"
         ]
-      }
+      },
+      "resultat": "1-0"
     },
     {
       "id": "2026-12-20-s04-bmg",
@@ -734,7 +760,7 @@
       "confiance": 2,
       "mise": 1,
       "analyse": "Gladbach est dernier avec 6 points et la pire défense du championnat (34 buts encaissés en 18 buts marqués). Ambiance très chaude à Gelsenkirchen. Cote estimée, peu de données sur la forme de Schalke.",
-      "statut": "en_attente",
+      "statut": "gagne",
       "fiche": {
         "score": "2-1",
         "scoresAlt": [
@@ -758,7 +784,8 @@
           "Plus de 2,5 buts (~1.70)",
           "Schalke plus de 1,5 but (~2.10)"
         ]
-      }
+      },
+      "resultat": "2-1"
     },
     {
       "id": "2026-12-20-ata-nap",
@@ -772,7 +799,7 @@
       "confiance": 3,
       "mise": 1,
       "analyse": "Match à pile ou face (Atalanta ~6/4, Napoli ~8/5). Les deux attaquent et les modèles voient du 1-1 ou du 2-2. Plus sûr de jouer un but de chaque côté que le vainqueur.",
-      "statut": "en_attente",
+      "statut": "gagne",
       "fiche": {
         "score": "1-1",
         "scoresAlt": [
@@ -796,7 +823,290 @@
           "Plus de 8,5 corners (~1.65)",
           "Atalanta plus de 1,5 but (~2.40)"
         ]
+      },
+      "resultat": "2-2"
+    },
+    {
+      "id": "2026-12-26-eve-sun",
+      "date": "2026-12-26T16:00:00+01:00",
+      "sport": "foot",
+      "competition": "Premier League",
+      "match": "Everton – Sunderland",
+      "pari": "Victoire Everton",
+      "cote": 1.95,
+      "coteMini": 1.85,
+      "confiance": 2,
+      "mise": 1,
+      "analyse": "Sunderland arrive avec beaucoup de blessés. Everton est légèrement favori (environ -104 / -115 selon les bookmakers), mais les avis sont partagés : certains voient un nul. Mise réduite.",
+      "statut": "en_attente",
+      "fiche": {
+        "score": "1-0",
+        "scoresAlt": [
+          "2-1",
+          "1-1"
+        ],
+        "buts": {
+          "attendus": "2,3",
+          "plus25": 42,
+          "btts": 48
+        },
+        "corners": {
+          "attendus": "9 à 10",
+          "info": "Everton à domicile devrait pousser davantage."
+        },
+        "cartons": {
+          "attendus": "4",
+          "info": "Match de bas de tableau, souvent haché."
+        },
+        "autres": [
+          "Moins de 2,5 buts (~1.75)"
+        ]
       }
+    },
+    {
+      "id": "2026-12-26-ful-bri",
+      "date": "2026-12-26T16:00:00+01:00",
+      "sport": "foot",
+      "competition": "Premier League",
+      "match": "Fulham – Brighton",
+      "pari": "Victoire Brighton",
+      "cote": 1.87,
+      "coteMini": 1.78,
+      "confiance": 3,
+      "mise": 1.5,
+      "analyse": "Brighton reste sur un 4-0 contre Ipswich et est 3e. Fulham est en panne de victoires et son entraîneur est sous pression. La plupart des modèles donnent Brighton.",
+      "statut": "en_attente",
+      "fiche": {
+        "score": "1-2",
+        "scoresAlt": [
+          "0-1",
+          "1-1"
+        ],
+        "buts": {
+          "attendus": "2,4",
+          "plus25": 45,
+          "btts": 50
+        },
+        "corners": {
+          "attendus": "10",
+          "info": "Brighton a beaucoup de possession à l'extérieur."
+        },
+        "cartons": {
+          "attendus": "4",
+          "info": "Rien de particulier signalé."
+        },
+        "autres": [
+          "Moins de 2,5 buts (~2.00)"
+        ],
+        "joueurs": [
+          {
+            "nom": "Diego Gómez",
+            "equipe": "Brighton",
+            "pari": "Buteur (à tout moment)",
+            "cote": 3.5,
+            "raison": "doublé contre Ipswich le 20/12 ; cote estimée, vérifie qu'il est titulaire"
+          }
+        ]
+      }
+    },
+    {
+      "id": "2026-12-26-ips-bre",
+      "date": "2026-12-26T16:00:00+01:00",
+      "sport": "foot",
+      "competition": "Premier League",
+      "match": "Ipswich – Brentford",
+      "pari": "Victoire Brentford",
+      "cote": 1.69,
+      "coteMini": 1.62,
+      "confiance": 3,
+      "mise": 1.5,
+      "analyse": "Ipswich (18e) vient de prendre 4-0 à Brighton et n'a plus gagné depuis octobre. Toutes les sources consultées voient Brentford gagner.",
+      "statut": "en_attente",
+      "fiche": {
+        "score": "1-2",
+        "scoresAlt": [
+          "0-2",
+          "1-1"
+        ],
+        "buts": {
+          "attendus": "2,6",
+          "plus25": 52,
+          "btts": 52
+        },
+        "corners": {
+          "attendus": "10",
+          "info": "Brentford plus de 5,5 corners proposé à ~1.95."
+        },
+        "cartons": {
+          "attendus": "4",
+          "info": "Ipswich en difficulté : plus de fautes attendues."
+        },
+        "autres": [
+          "Brentford plus de 5,5 corners (~1.95)"
+        ]
+      }
+    },
+    {
+      "id": "2026-12-26-tot-bou",
+      "date": "2026-12-26T16:00:00+01:00",
+      "sport": "foot",
+      "competition": "Premier League",
+      "match": "Tottenham – Bournemouth",
+      "pari": "Les deux équipes marquent : Oui",
+      "cote": 1.65,
+      "coteMini": 1.58,
+      "confiance": 2,
+      "mise": 1,
+      "analyse": "Le vainqueur est très incertain (Tottenham à environ 2.27). Bournemouth marque souvent mais a laissé filer 11 points en menant au score, le record du championnat. Cote estimée.",
+      "statut": "en_attente",
+      "fiche": {
+        "score": "1-1",
+        "scoresAlt": [
+          "2-1",
+          "2-2"
+        ],
+        "buts": {
+          "attendus": "2,7",
+          "plus25": 52,
+          "btts": 58
+        },
+        "corners": {
+          "attendus": "10 à 11",
+          "info": "Tottenham centre beaucoup : « Tottenham premier à 9 corners » proposé à ~4.80."
+        },
+        "cartons": {
+          "attendus": "4 à 5",
+          "info": "Duel intense attendu au milieu de terrain."
+        },
+        "autres": [
+          "Plus de 2,5 buts (~1.75)"
+        ]
+      }
+    },
+    {
+      "id": "2026-12-26-hul-liv",
+      "date": "2026-12-26T18:30:00+01:00",
+      "sport": "foot",
+      "competition": "Premier League",
+      "match": "Hull City – Liverpool",
+      "pari": "Moins de 3,5 buts",
+      "cote": 1.6,
+      "coteMini": 1.52,
+      "confiance": 3,
+      "mise": 1,
+      "analyse": "Liverpool gagne seulement 43 % du temps selon l'Opta Supercomputer : la cote de 1.53 sur Liverpool ne vaut donc pas le coup. Hull a le gardien qui fait le plus d'arrêts du championnat et défend en bloc (5-3-2). Match plus serré que prévu.",
+      "statut": "en_attente",
+      "fiche": {
+        "score": "1-1",
+        "scoresAlt": [
+          "0-1",
+          "1-2"
+        ],
+        "buts": {
+          "attendus": "2,3",
+          "plus25": 40,
+          "btts": 50
+        },
+        "corners": {
+          "attendus": "10",
+          "info": "Liverpool devrait dominer les corners face au bloc bas de Hull."
+        },
+        "cartons": {
+          "attendus": "3 à 4",
+          "info": "Rien de particulier signalé."
+        },
+        "autres": [
+          "Nul ou Hull (1X) (~2.10)"
+        ]
+      }
+    },
+    {
+      "id": "2026-12-26-new-mci",
+      "date": "2026-12-26T21:00:00+01:00",
+      "sport": "foot",
+      "competition": "Premier League",
+      "match": "Newcastle – Manchester City",
+      "pari": "Les deux équipes marquent : Oui",
+      "cote": 1.5,
+      "coteMini": 1.45,
+      "confiance": 3,
+      "mise": 1.5,
+      "analyse": "Les deux défenses prennent l'eau ces dernières semaines. Plusieurs sources voient du 2-2 ou du 1-2. City est 2e (31 points), Newcastle 8e (25).",
+      "statut": "en_attente",
+      "fiche": {
+        "score": "1-2",
+        "scoresAlt": [
+          "2-2",
+          "1-1"
+        ],
+        "buts": {
+          "attendus": "3,0",
+          "plus25": 62,
+          "btts": 65
+        },
+        "corners": {
+          "attendus": "10",
+          "info": "City dominera la possession."
+        },
+        "cartons": {
+          "attendus": "4",
+          "info": "Gros choc, intensité attendue."
+        },
+        "autres": [
+          "Plus de 2,5 buts (~1.65)"
+        ],
+        "joueurs": [
+          {
+            "nom": "Erling Haaland",
+            "equipe": "Manchester City",
+            "pari": "Buteur (à tout moment)",
+            "cote": 1.75,
+            "raison": "tireur numéro 1 de City, mais Maresca a parlé de le faire souffler : vérifie qu'il est titulaire avant de jouer"
+          }
+        ]
+      }
+    },
+    {
+      "id": "2026-12-26-cha-atl",
+      "date": "2026-12-27T01:00:00+01:00",
+      "sport": "nba",
+      "competition": "NBA",
+      "match": "Hornets – Hawks",
+      "pari": "Victoire Hawks",
+      "cote": 1.56,
+      "coteMini": 1.5,
+      "confiance": 3,
+      "mise": 1.5,
+      "analyse": "Modèle Dimers à 70 % pour Atlanta : c'est son meilleur pari du jour. Heure approximative, à vérifier.",
+      "statut": "en_attente"
+    },
+    {
+      "id": "2026-12-26-mem-lac",
+      "date": "2026-12-27T02:00:00+01:00",
+      "sport": "nba",
+      "competition": "NBA",
+      "match": "Grizzlies – Clippers",
+      "pari": "Grizzlies -8,5 (handicap)",
+      "cote": 1.91,
+      "coteMini": 1.83,
+      "confiance": 3,
+      "mise": 1,
+      "analyse": "Modèle à 74 % pour Memphis. Les Clippers viennent de prendre 38 points d'écart à Denver (126-88). Heure approximative, à vérifier.",
+      "statut": "en_attente"
+    },
+    {
+      "id": "2026-12-26-orl-tor",
+      "date": "2026-12-27T01:00:00+01:00",
+      "sport": "nba",
+      "competition": "NBA",
+      "match": "Magic – Raptors",
+      "pari": "Victoire Magic",
+      "cote": 1.66,
+      "coteMini": 1.58,
+      "confiance": 2,
+      "mise": 1,
+      "analyse": "Orlando favori de 3,5 points, projection 113-108. Écart serré, d'où une mise réduite. Heure approximative, à vérifier.",
+      "statut": "en_attente"
     }
   ]
 }
