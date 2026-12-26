@@ -95,10 +95,11 @@
     <button data-f="combine">Combinés</button>
   </div>
 
-  <h2>À jouer</h2>
-  <div id="avenir"></div>
-  <h2>Historique</h2>
-  <div id="histo"></div>
+  <div class="tabs" id="vues">
+    <button data-vue="ajouer" class="on">À jouer</button>
+    <button data-vue="recents">5 derniers jours</button>
+  </div>
+  <div id="liste"></div>
 
   <footer>
     <p><b>Comment lire :</b> la <b>mise</b> est un % de ta bankroll (1 % = petite confiance, 2 % = forte). Ne dépasse jamais 3 % sur un pari.
@@ -117,6 +118,13 @@ const bankInput = document.getElementById("bankroll");
 bankInput.value = localStorage.getItem("bankroll") || "100";
 bankInput.addEventListener("input", () => { localStorage.setItem("bankroll", bankInput.value); render(); });
 
+let vueListe = "ajouer";
+document.getElementById("vues").addEventListener("click", e => {
+  const b = e.target.closest("button"); if (!b) return;
+  vueListe = b.dataset.vue;
+  document.querySelectorAll("#vues button").forEach(x => x.classList.toggle("on", x === b));
+  render();
+});
 document.getElementById("tabs").addEventListener("click", e => {
   const b = e.target.closest("button"); if (!b) return;
   filtre = b.dataset.f;
@@ -185,10 +193,17 @@ function render(){
   if (!data) return;
   const bank = Math.max(0, parseFloat(bankInput.value) || 0);
   const list = data.pronos.filter(p => filtre === "tous" || p.sport === filtre);
-  const avenir = list.filter(p => p.statut === "en_attente").sort((a,b) => a.date.localeCompare(b.date));
-  const histo = list.filter(p => p.statut !== "en_attente").sort((a,b) => b.date.localeCompare(a.date));
-  document.getElementById("avenir").innerHTML = avenir.map(p => card(p,bank)).join("") || '<div class="empty">Aucun prono en attente. Demande une mise à jour !</div>';
-  document.getElementById("histo").innerHTML = histo.map(p => card(p,bank)).join("") || '<div class="empty">Pas encore de résultats.</div>';
+  // À jouer = match pas encore commencé ; 5 derniers jours = matchs déjà joués récemment (les plus anciens sont masqués)
+  const now = Date.now(), cinqJours = 5 * 24 * 3600e3;
+  const aJouer = list.filter(p => new Date(p.date) > now).sort((a,b) => new Date(a.date) - new Date(b.date));
+  const recents = list.filter(p => { const t = new Date(p.date); return t <= now && t >= now - cinqJours; })
+                      .sort((a,b) => new Date(b.date) - new Date(a.date));
+  document.querySelector('[data-vue="ajouer"]').textContent = `À jouer (${aJouer.length})`;
+  document.querySelector('[data-vue="recents"]').textContent = `5 derniers jours (${recents.length})`;
+  document.getElementById("liste").innerHTML = vueListe === "ajouer"
+    ? (aJouer.map(p => card(p,bank)).join("") || '<div class="empty">Aucun prono à jouer pour l\'instant. Les nouveaux arrivent chaque matin vers 8h.</div>')
+    : (recents.map(p => card(p,bank)).join("") || '<div class="empty">Aucun match joué ces 5 derniers jours.</div>');
+  const histo = list.filter(p => p.statut !== "en_attente"); // bilan : tout l'historique
 
   // Bilan (sur le filtre en cours)
   const fini = histo.filter(p => p.statut !== "rembourse");
