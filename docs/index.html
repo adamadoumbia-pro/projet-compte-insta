@@ -97,7 +97,7 @@
 
   <div class="tabs" id="vues">
     <button data-vue="ajouer" class="on">À jouer</button>
-    <button data-vue="recents">5 derniers jours</button>
+    <button data-vue="recents">2 derniers jours</button>
   </div>
   <div id="liste"></div>
 
@@ -193,16 +193,16 @@ function render(){
   if (!data) return;
   const bank = Math.max(0, parseFloat(bankInput.value) || 0);
   const list = data.pronos.filter(p => filtre === "tous" || p.sport === filtre);
-  // À jouer = match pas encore commencé ; 5 derniers jours = matchs déjà joués récemment (les plus anciens sont masqués)
-  const now = Date.now(), cinqJours = 5 * 24 * 3600e3;
+  // À jouer = match pas encore commencé ; 2 derniers jours = matchs déjà joués récemment (les plus anciens sont masqués)
+  const now = Date.now(), deuxJours = 2 * 24 * 3600e3;
   const aJouer = list.filter(p => new Date(p.date) > now).sort((a,b) => new Date(a.date) - new Date(b.date));
-  const recents = list.filter(p => { const t = new Date(p.date); return t <= now && t >= now - cinqJours; })
+  const recents = list.filter(p => { const t = new Date(p.date); return t <= now && t >= now - deuxJours; })
                       .sort((a,b) => new Date(b.date) - new Date(a.date));
   document.querySelector('[data-vue="ajouer"]').textContent = `À jouer (${aJouer.length})`;
-  document.querySelector('[data-vue="recents"]').textContent = `5 derniers jours (${recents.length})`;
+  document.querySelector('[data-vue="recents"]').textContent = `2 derniers jours (${recents.length})`;
   document.getElementById("liste").innerHTML = vueListe === "ajouer"
     ? (aJouer.map(p => card(p,bank)).join("") || '<div class="empty">Aucun prono à jouer pour l\'instant. Les nouveaux arrivent chaque matin vers 8h.</div>')
-    : (recents.map(p => card(p,bank)).join("") || '<div class="empty">Aucun match joué ces 5 derniers jours.</div>');
+    : (recents.map(p => card(p,bank)).join("") || '<div class="empty">Aucun match joué ces 2 derniers jours.</div>');
   const histo = list.filter(p => p.statut !== "en_attente"); // bilan : tout l'historique
 
   // Bilan (sur le filtre en cours)
