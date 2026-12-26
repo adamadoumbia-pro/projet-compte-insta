@@ -71,7 +71,6 @@
     <div>
       <h1>Pronos Foot · NBA · NHL</h1>
       <div class="sub" id="maj">Chargement…</div>
-      <a href="app/" style="display:inline-block;margin-top:6px;color:var(--blue);font-size:14px;text-decoration:none">💬 Rejoindre la communauté →</a>
     </div>
     <label class="bank">Bankroll <input id="bankroll" type="number" min="0" step="10" inputmode="decimal"> €</label>
   </header>
@@ -197,15 +196,23 @@ function render(){
   sr.className = profit > 0 ? "pos" : profit < 0 ? "neg" : "";
 }
 
-fetch("pronos.json?v=" + Date.now())
-  .then(r => r.json())
-  .then(d => {
-    data = d;
-    document.getElementById("maj").textContent = "Mis à jour le " + fmtDate(d.maj);
-    if (d.note){ const n = document.getElementById("note"); n.textContent = "⚠️ " + d.note; n.hidden = false; }
-    render();
-  })
-  .catch(() => { document.getElementById("maj").textContent = "Impossible de charger les pronostics."; });
+// Chargement + rechargement automatique (toutes les 5 min et au retour sur l'appli)
+function charger(){
+  return fetch("pronos.json?v=" + Date.now(), {cache:"no-store"})
+    .then(r => r.json())
+    .then(d => {
+      if (data && data.maj === d.maj) return;
+      data = d;
+      document.getElementById("maj").textContent = "Mis à jour le " + fmtDate(d.maj);
+      const n = document.getElementById("note");
+      if (d.note){ n.textContent = "⚠️ " + d.note; n.hidden = false; } else n.hidden = true;
+      render();
+    })
+    .catch(() => { if (!data) document.getElementById("maj").textContent = "Impossible de charger les pronostics."; });
+}
+charger();
+setInterval(charger, 5 * 60 * 1000);
+document.addEventListener("visibilitychange", () => { if (!document.hidden) charger(); });
 </script>
 </body>
 </html>
