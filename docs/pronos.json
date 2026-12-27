@@ -1,6 +1,6 @@
 {
-  "maj": "2026-12-26T13:55:00+01:00",
-  "note": "Boxing Day : 6 matchs de Premier League à venir (Villa–Leeds déjà commencé). NHL en pause de Noël. Heures NBA approximatives. Vérifie les cotes chez ton bookmaker et ne joue pas sous la 'cote mini'.",
+  "maj": "2026-12-27T08:15:00+01:00",
+  "note": "27/12 : 3 matchs de Premier League (heures à vérifier, les sources ne sont pas d'accord). NHL de retour ce soir. Pas de prono NBA : les sources fiables manquaient. Ne joue pas sous la 'cote mini'.",
   "pronos": [
     {
       "id": "2026-12-20-bri-ips",
@@ -838,7 +838,7 @@
       "confiance": 2,
       "mise": 1,
       "analyse": "Sunderland arrive avec beaucoup de blessés. Everton est légèrement favori (environ -104 / -115 selon les bookmakers), mais les avis sont partagés : certains voient un nul. Mise réduite.",
-      "statut": "en_attente",
+      "statut": "perdu",
       "fiche": {
         "score": "1-0",
         "scoresAlt": [
@@ -861,7 +861,8 @@
         "autres": [
           "Moins de 2,5 buts (~1.75)"
         ]
-      }
+      },
+      "resultat": "0-2"
     },
     {
       "id": "2026-12-26-ful-bri",
@@ -875,7 +876,7 @@
       "confiance": 3,
       "mise": 1.5,
       "analyse": "Brighton reste sur un 4-0 contre Ipswich et est 3e. Fulham est en panne de victoires et son entraîneur est sous pression. La plupart des modèles donnent Brighton.",
-      "statut": "en_attente",
+      "statut": "gagne",
       "fiche": {
         "score": "1-2",
         "scoresAlt": [
@@ -907,7 +908,8 @@
             "raison": "doublé contre Ipswich le 20/12 ; cote estimée, vérifie qu'il est titulaire"
           }
         ]
-      }
+      },
+      "resultat": "0-4"
     },
     {
       "id": "2026-12-26-ips-bre",
@@ -921,7 +923,7 @@
       "confiance": 3,
       "mise": 1.5,
       "analyse": "Ipswich (18e) vient de prendre 4-0 à Brighton et n'a plus gagné depuis octobre. Toutes les sources consultées voient Brentford gagner.",
-      "statut": "en_attente",
+      "statut": "perdu",
       "fiche": {
         "score": "1-2",
         "scoresAlt": [
@@ -944,7 +946,8 @@
         "autres": [
           "Brentford plus de 5,5 corners (~1.95)"
         ]
-      }
+      },
+      "resultat": "0-0"
     },
     {
       "id": "2026-12-26-tot-bou",
@@ -958,7 +961,7 @@
       "confiance": 2,
       "mise": 1,
       "analyse": "Le vainqueur est très incertain (Tottenham à environ 2.27). Bournemouth marque souvent mais a laissé filer 11 points en menant au score, le record du championnat. Cote estimée.",
-      "statut": "en_attente",
+      "statut": "perdu",
       "fiche": {
         "score": "1-1",
         "scoresAlt": [
@@ -981,7 +984,8 @@
         "autres": [
           "Plus de 2,5 buts (~1.75)"
         ]
-      }
+      },
+      "resultat": "1-0"
     },
     {
       "id": "2026-12-26-hul-liv",
@@ -995,7 +999,7 @@
       "confiance": 3,
       "mise": 1,
       "analyse": "Liverpool gagne seulement 43 % du temps selon l'Opta Supercomputer : la cote de 1.53 sur Liverpool ne vaut donc pas le coup. Hull a le gardien qui fait le plus d'arrêts du championnat et défend en bloc (5-3-2). Match plus serré que prévu.",
-      "statut": "en_attente",
+      "statut": "gagne",
       "fiche": {
         "score": "1-1",
         "scoresAlt": [
@@ -1018,7 +1022,8 @@
         "autres": [
           "Nul ou Hull (1X) (~2.10)"
         ]
-      }
+      },
+      "resultat": "1-1"
     },
     {
       "id": "2026-12-26-new-mci",
@@ -1032,7 +1037,7 @@
       "confiance": 3,
       "mise": 1.5,
       "analyse": "Les deux défenses prennent l'eau ces dernières semaines. Plusieurs sources voient du 2-2 ou du 1-2. City est 2e (31 points), Newcastle 8e (25).",
-      "statut": "en_attente",
+      "statut": "gagne",
       "fiche": {
         "score": "1-2",
         "scoresAlt": [
@@ -1064,7 +1069,8 @@
             "raison": "tireur numéro 1 de City, mais Maresca a parlé de le faire souffler : vérifie qu'il est titulaire avant de jouer"
           }
         ]
-      }
+      },
+      "resultat": "1-2"
     },
     {
       "id": "2026-12-26-cha-atl",
@@ -1078,7 +1084,8 @@
       "confiance": 3,
       "mise": 1.5,
       "analyse": "Modèle Dimers à 70 % pour Atlanta : c'est son meilleur pari du jour. Heure approximative, à vérifier.",
-      "statut": "en_attente"
+      "statut": "perdu",
+      "resultat": "Hornets 111-107"
     },
     {
       "id": "2026-12-26-mem-lac",
@@ -1092,7 +1099,8 @@
       "confiance": 3,
       "mise": 1,
       "analyse": "Modèle à 74 % pour Memphis. Les Clippers viennent de prendre 38 points d'écart à Denver (126-88). Heure approximative, à vérifier.",
-      "statut": "en_attente"
+      "statut": "gagne",
+      "resultat": "Grizzlies 122-100"
     },
     {
       "id": "2026-12-26-orl-tor",
@@ -1106,6 +1114,156 @@
       "confiance": 2,
       "mise": 1,
       "analyse": "Orlando favori de 3,5 points, projection 113-108. Écart serré, d'où une mise réduite. Heure approximative, à vérifier.",
+      "statut": "gagne",
+      "resultat": "Magic 94-84"
+    },
+    {
+      "id": "2026-12-27-cov-che",
+      "date": "2026-12-27T15:00:00+01:00",
+      "sport": "foot",
+      "competition": "Premier League",
+      "match": "Coventry – Chelsea",
+      "pari": "Plus de 2,5 buts",
+      "cote": 1.8,
+      "coteMini": 1.7,
+      "confiance": 3,
+      "mise": 1,
+      "analyse": "5 des 8 matchs de Coventry à domicile et 5 des 7 de Chelsea à l'extérieur ont dépassé 2,5 buts. Chelsea sans Colwill (suspendu) ni Reece James, et vient de perdre 0-2 contre Villa. Coventry sans Awoniyi ni Wright. Cote estimée.",
+      "statut": "en_attente",
+      "fiche": {
+        "score": "1-2",
+        "scoresAlt": [
+          "2-2",
+          "1-3"
+        ],
+        "buts": {
+          "attendus": "2,9",
+          "plus25": 58,
+          "btts": 60
+        },
+        "corners": {
+          "attendus": "9 à 10",
+          "info": "Coventry obtient peu de corners, Chelsea défend bien les coups de pied arrêtés."
+        },
+        "cartons": {
+          "attendus": "4 à 5",
+          "info": "Chelsea a fini à 10 contre Villa (Gomes exclu)."
+        },
+        "autres": [
+          "Les deux marquent (~1.70)",
+          "Chelsea gagne (~1.65)"
+        ]
+      }
+    },
+    {
+      "id": "2026-12-27-mun-nfo",
+      "date": "2026-12-27T17:30:00+01:00",
+      "sport": "foot",
+      "competition": "Premier League",
+      "match": "Manchester United – Nottingham Forest",
+      "pari": "Les deux équipes marquent : Oui",
+      "cote": 1.72,
+      "coteMini": 1.62,
+      "confiance": 3,
+      "mise": 1,
+      "analyse": "United est dernier mais a marqué 2 buts à Arsenal (défaite 3-2). Forest est invaincu sur ses 5 derniers matchs de championnat. Opta : 43 % United, 31 % Forest. Rotowire conseille aussi un pari « les deux marquent ». Cote estimée.",
+      "statut": "en_attente",
+      "fiche": {
+        "score": "2-1",
+        "scoresAlt": [
+          "1-1",
+          "1-2"
+        ],
+        "buts": {
+          "attendus": "2,7",
+          "plus25": 55,
+          "btts": 58
+        },
+        "corners": {
+          "attendus": "10",
+          "info": "United devrait avoir le ballon à domicile."
+        },
+        "cartons": {
+          "attendus": "4 à 5",
+          "info": "Match sous pression pour United."
+        },
+        "autres": [
+          "United ou nul + les deux marquent (~1.87)"
+        ],
+        "joueurs": [
+          {
+            "nom": "Bruno Fernandes",
+            "equipe": "Manchester United",
+            "pari": "Buteur (à tout moment)",
+            "cote": 3.2,
+            "raison": "doublé contre Arsenal le 20/12 et tireur des penaltys ; cote estimée, vérifie qu'il est titulaire"
+          }
+        ]
+      }
+    },
+    {
+      "id": "2026-12-27-cry-ars",
+      "date": "2026-12-27T20:00:00+01:00",
+      "sport": "foot",
+      "competition": "Premier League",
+      "match": "Crystal Palace – Arsenal",
+      "pari": "Victoire Arsenal",
+      "cote": 1.36,
+      "coteMini": 1.36,
+      "confiance": 3,
+      "mise": 0,
+      "analyse": "Pas de mise : Opta donne Arsenal gagnant à 61 %, alors qu'une cote de 1.36 suppose 73 %. Arsenal est le plus fort mais le prix est trop bas. Palace encaisse souvent en fin de match : « Arsenal gagne la 2e mi-temps » à ~1.67 est l'option la plus intéressante, avec une petite mise si tu veux.",
+      "statut": "en_attente",
+      "fiche": {
+        "score": "0-2",
+        "scoresAlt": [
+          "1-2",
+          "0-1"
+        ],
+        "buts": {
+          "attendus": "2,6",
+          "plus25": 50,
+          "btts": 45
+        },
+        "corners": {
+          "attendus": "10 à 11",
+          "info": "Arsenal domine en général les corners."
+        },
+        "cartons": {
+          "attendus": "4",
+          "info": "Derby londonien."
+        },
+        "autres": [
+          "Arsenal gagne la 2e mi-temps (~1.67)"
+        ]
+      }
+    },
+    {
+      "id": "2026-12-27-cbj-edm",
+      "date": "2026-12-28T00:00:00+01:00",
+      "sport": "nhl",
+      "competition": "NHL",
+      "match": "Blue Jackets – Oilers",
+      "pari": "Victoire Oilers",
+      "cote": 1.6,
+      "coteMini": 1.52,
+      "confiance": 3,
+      "mise": 1,
+      "analyse": "Projection Bleacher Nation : 4-3 pour Edmonton. Les Oilers ont gagné 3-2 à Anaheim le 20/12. Heure approximative (18h heure de New York).",
+      "statut": "en_attente"
+    },
+    {
+      "id": "2026-12-27-bos-njd",
+      "date": "2026-12-28T01:00:00+01:00",
+      "sport": "nhl",
+      "competition": "NHL",
+      "match": "Bruins – Devils",
+      "pari": "Victoire Devils",
+      "cote": 1.47,
+      "coteMini": 1.42,
+      "confiance": 3,
+      "mise": 1,
+      "analyse": "Projection Bleacher Nation : 5-2 pour New Jersey, cote ~1.47. Heure approximative (19h heure de New York). Vérifie le gardien titulaire.",
       "statut": "en_attente"
     }
   ]
