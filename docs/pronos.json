@@ -1,6 +1,6 @@
 {
-  "maj": "2026-12-28T08:10:00+01:00",
-  "note": "28/12 : pas de foot dans le périmètre (la Premier League reprend les 29 et 30/12). Bruins–Devils d'hier : score final pas encore trouvé, prono laissé en attente. Ne joue pas sous la 'cote mini'.",
+  "maj": "2026-12-29T08:10:00+01:00",
+  "note": "29/12 : 3 matchs de Premier League ce soir (Hull–Leeds et Tottenham–Brighton à 20:30, Everton–City à 21:15). Pas de prono NHL : il manquait des cotes fiables. Ne joue pas sous la 'cote mini'.",
   "pronos": [
     {
       "id": "2026-12-20-bri-ips",
@@ -1268,7 +1268,8 @@
       "confiance": 3,
       "mise": 1,
       "analyse": "Projection Bleacher Nation : 5-2 pour New Jersey, cote ~1.47. Heure approximative (19h heure de New York). Vérifie le gardien titulaire.",
-      "statut": "en_attente"
+      "statut": "perdu",
+      "resultat": "Bruins 4-1"
     },
     {
       "id": "2026-12-28-min-vgk",
@@ -1282,7 +1283,8 @@
       "confiance": 3,
       "mise": 1,
       "analyse": "Match à domicile pour Minnesota. Projection Bleacher Nation : 4-3 pour le Wild, cote -144, et un match plutôt fermé (moins de 6,5 buts, 6,3 buts projetés).",
-      "statut": "en_attente"
+      "statut": "gagne",
+      "resultat": "Wild 4-3 (prolongation)"
     },
     {
       "id": "2026-12-28-wsh-edm",
@@ -1296,7 +1298,8 @@
       "confiance": 2,
       "mise": 1,
       "analyse": "Edmonton a joué hier soir à Columbus (victoire 4-3 en prolongation) : deux matchs en deux soirs, donc fatigue. Projection : 4-3 pour Washington à -156. Une source place ce match au 29/12 : vérifie la date.",
-      "statut": "en_attente"
+      "statut": "gagne",
+      "resultat": "Capitals 4-2"
     },
     {
       "id": "2026-12-28-fla-nsh",
@@ -1310,7 +1313,8 @@
       "confiance": 3,
       "mise": 1,
       "analyse": "Florida a gagné 8 de ses 10 matchs où il était coté -170 ou moins. Projection : 4-3. Lieu et date confirmés par une seule source.",
-      "statut": "en_attente"
+      "statut": "gagne",
+      "resultat": "Panthers 3-2 (prolongation)"
     },
     {
       "id": "2026-12-28-den-min",
@@ -1324,6 +1328,151 @@
       "confiance": 3,
       "mise": 1,
       "analyse": "Modèle Dimers : 70 % de chances de victoire pour Denver et un léger avantage sur le handicap -6,5 (-108). Les Nuggets ont battu les Clippers de 38 points le 21/12.",
+      "statut": "perdu",
+      "resultat": "Timberwolves 113-101"
+    },
+    {
+      "id": "2026-12-29-tot-bri",
+      "date": "2026-12-29T20:30:00+01:00",
+      "sport": "foot",
+      "competition": "Premier League",
+      "match": "Tottenham – Brighton",
+      "pari": "Brighton ou nul (double chance)",
+      "cote": 1.55,
+      "coteMini": 1.48,
+      "confiance": 3,
+      "mise": 1.5,
+      "analyse": "Tottenham a beaucoup de blessés : Simons, Odobert, Savio, Adarabioyo, Dubravka et Mudryk. Brighton vient de gagner 4-0 à Ipswich puis 4-0 à Fulham. Les prédictions consultées vont de 1-1 à 1-3. Brighton est à ~2.45 (+145) en victoire sèche. Cote double chance estimée.",
+      "statut": "en_attente",
+      "fiche": {
+        "score": "1-2",
+        "scoresAlt": [
+          "1-1",
+          "1-3"
+        ],
+        "buts": {
+          "attendus": "2,8",
+          "plus25": 56,
+          "btts": 58
+        },
+        "corners": {
+          "attendus": "10",
+          "info": "Brighton garde beaucoup le ballon à l'extérieur."
+        },
+        "cartons": {
+          "attendus": "4",
+          "info": "Rien de particulier signalé."
+        },
+        "autres": [
+          "Brighton gagne (~2.45)",
+          "Plus de 2,5 buts (~1.75)"
+        ],
+        "joueurs": [
+          {
+            "nom": "Diego Gómez",
+            "equipe": "Brighton",
+            "pari": "Buteur (à tout moment)",
+            "cote": 3.5,
+            "raison": "doublé contre Ipswich le 20/12, Brighton a marqué 8 buts en 2 matchs ; cote estimée, vérifie qu'il est titulaire"
+          }
+        ]
+      }
+    },
+    {
+      "id": "2026-12-29-hul-lee",
+      "date": "2026-12-29T20:30:00+01:00",
+      "sport": "foot",
+      "competition": "Premier League",
+      "match": "Hull City – Leeds",
+      "pari": "Moins de 2,5 buts",
+      "cote": 1.7,
+      "coteMini": 1.6,
+      "confiance": 3,
+      "mise": 1,
+      "analyse": "Hull défend en bloc : il a tenu Liverpool en échec 1-1 et a le gardien qui fait le plus d'arrêts du championnat. McBurnie est absent. Les prédictions disent 1-1 ou 0-0. Cote estimée.",
+      "statut": "en_attente",
+      "fiche": {
+        "score": "1-1",
+        "scoresAlt": [
+          "0-0",
+          "0-1"
+        ],
+        "buts": {
+          "attendus": "2,1",
+          "plus25": 38,
+          "btts": 48
+        },
+        "corners": {
+          "attendus": "9",
+          "info": "Leeds devrait avoir un peu plus le ballon."
+        },
+        "cartons": {
+          "attendus": "4 à 5",
+          "info": "Match à enjeu pour le maintien."
+        },
+        "autres": [
+          "Match nul (~3.30)"
+        ]
+      }
+    },
+    {
+      "id": "2026-12-29-eve-mci",
+      "date": "2026-12-29T21:15:00+01:00",
+      "sport": "foot",
+      "competition": "Premier League",
+      "match": "Everton – Manchester City",
+      "pari": "Victoire Manchester City",
+      "cote": 1.62,
+      "coteMini": 1.55,
+      "confiance": 3,
+      "mise": 1.5,
+      "analyse": "Everton n'a gagné aucun de ses 7 derniers matchs de championnat et vient de perdre 0-2 à domicile contre Sunderland. City a gagné 2-1 à Newcastle, et seul Kovacic est absent. Prédictions : 0-2 ou 1-3. Cote DraftKings à -160.",
+      "statut": "en_attente",
+      "fiche": {
+        "score": "0-2",
+        "scoresAlt": [
+          "1-2",
+          "0-1"
+        ],
+        "buts": {
+          "attendus": "2,7",
+          "plus25": 55,
+          "btts": 45
+        },
+        "corners": {
+          "attendus": "10 à 11",
+          "info": "City dominera la possession et les corners."
+        },
+        "cartons": {
+          "attendus": "4",
+          "info": "Rien de particulier signalé."
+        },
+        "autres": [
+          "City gagne et plus de 1,5 buts (~1.90)"
+        ],
+        "joueurs": [
+          {
+            "nom": "Erling Haaland",
+            "equipe": "Manchester City",
+            "pari": "Buteur (à tout moment)",
+            "cote": 1.8,
+            "raison": "tireur numéro 1 de City ; Maresca a parlé de le faire souffler pendant les fêtes : joue-le seulement s'il est titulaire"
+          }
+        ]
+      }
+    },
+    {
+      "id": "2026-12-29-okc-mil",
+      "date": "2026-12-30T02:00:00+01:00",
+      "sport": "nba",
+      "competition": "NBA",
+      "match": "Thunder – Bucks",
+      "pari": "Bucks +11,5 (handicap)",
+      "cote": 1.94,
+      "coteMini": 1.85,
+      "confiance": 2,
+      "mise": 1,
+      "analyse": "OKC est favori de 12,5 points chez les bookmakers. Le modèle Dimers donne 57,5 % de chances que Milwaukee reste à moins de 12 points d'écart. Les gros écarts sont souvent trop gonflés en NBA.",
       "statut": "en_attente"
     }
   ]
