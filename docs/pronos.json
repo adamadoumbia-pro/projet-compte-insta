@@ -1,6 +1,6 @@
 {
-  "maj": "2026-12-30T08:10:00+01:00",
-  "note": "30/12 : 3 pronos de Premier League ce soir. Palace–Bournemouth et Newcastle–Forest laissés de côté (trop incertains). Pas de prono NBA/NHL : aucune analyse fiable trouvée pour ce soir. Ne joue pas sous la 'cote mini'.",
+  "maj": "2026-12-30T10:30:00+01:00",
+  "note": "30/12 : 3 pronos de Premier League ce soir, puis NBA et NHL cette nuit (ajoutés après coup). Ne joue pas sous la 'cote mini'.",
   "pronos": [
     {
       "id": "2026-12-20-bri-ips",
@@ -1617,6 +1617,76 @@
           }
         ]
       }
+    },
+    {
+      "id": "2026-12-30-chi-bos",
+      "date": "2026-12-31T02:00:00+01:00",
+      "sport": "nba",
+      "competition": "NBA",
+      "match": "Bulls – Celtics",
+      "pari": "Bulls +11,5 (handicap)",
+      "cote": 1.91,
+      "coteMini": 1.83,
+      "confiance": 3,
+      "mise": 1,
+      "analyse": "Boston est très favori (-12,5 points, -581). Le modèle Dimers donne 55,7 % de chances que Chicago reste à moins de 12 points : c'est son meilleur pari du jour. Cote standard -110.",
+      "statut": "en_attente"
+    },
+    {
+      "id": "2026-12-30-uta-nyk",
+      "date": "2026-12-31T03:00:00+01:00",
+      "sport": "nba",
+      "competition": "NBA",
+      "match": "Jazz – Knicks",
+      "pari": "Victoire Knicks",
+      "cote": 1.5,
+      "coteMini": 1.45,
+      "confiance": 3,
+      "mise": 1,
+      "analyse": "Le modèle Dimers donne 66 % à New York (projection 115-110) et voit une bonne affaire sur la victoire des Knicks. Cote estimée : ne joue pas en dessous de 1.45.",
+      "statut": "en_attente"
+    },
+    {
+      "id": "2026-12-30-phx-phi",
+      "date": "2026-12-31T03:00:00+01:00",
+      "sport": "nba",
+      "competition": "NBA",
+      "match": "Suns – 76ers",
+      "pari": "Victoire Suns",
+      "cote": 1.7,
+      "coteMini": 1.62,
+      "confiance": 2,
+      "mise": 1,
+      "analyse": "Le modèle Dimers donne 62 % à Phoenix (projection 111-108) et voit une bonne affaire sur la victoire des Suns. Cote estimée. Vérifie si Embiid joue : il était absent le 21/12.",
+      "statut": "en_attente"
+    },
+    {
+      "id": "2026-12-30-bos-edm",
+      "date": "2026-12-31T01:30:00+01:00",
+      "sport": "nhl",
+      "competition": "NHL",
+      "match": "Bruins – Oilers",
+      "pari": "Victoire Oilers (prolongation incluse)",
+      "cote": 1.74,
+      "coteMini": 1.68,
+      "confiance": 2,
+      "mise": 0.5,
+      "analyse": "Sportskeeda voit 5-2 pour Edmonton, et le gardien de Boston enchaîne un 3e match d'affilée. Mais le modèle Dimers ne donne que 53,5 % aux Oilers, sous la cote de -135 : petite mise seulement.",
+      "statut": "en_attente"
+    },
+    {
+      "id": "2026-12-30-van-sea",
+      "date": "2026-12-31T04:00:00+01:00",
+      "sport": "nhl",
+      "competition": "NHL",
+      "match": "Canucks – Kraken",
+      "pari": "Victoire Canucks (prolongation incluse)",
+      "cote": 1.93,
+      "coteMini": 1.85,
+      "confiance": 2,
+      "mise": 1,
+      "analyse": "Seattle joue son 2e match en deux soirs. Projection Last Word on Sports : 4-3 pour Vancouver. Cotes très proches (-108 contre -112).",
+      "statut": "en_attente"
     }
   ]
 }
