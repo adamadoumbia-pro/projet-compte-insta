@@ -1,6 +1,6 @@
 {
-  "maj": "2026-12-29T08:10:00+01:00",
-  "note": "29/12 : 3 matchs de Premier League ce soir (Hull–Leeds et Tottenham–Brighton à 20:30, Everton–City à 21:15). Pas de prono NHL : il manquait des cotes fiables. Ne joue pas sous la 'cote mini'.",
+  "maj": "2026-12-30T08:10:00+01:00",
+  "note": "30/12 : 3 pronos de Premier League ce soir. Palace–Bournemouth et Newcastle–Forest laissés de côté (trop incertains). Pas de prono NBA/NHL : aucune analyse fiable trouvée pour ce soir. Ne joue pas sous la 'cote mini'.",
   "pronos": [
     {
       "id": "2026-12-20-bri-ips",
@@ -1343,7 +1343,7 @@
       "confiance": 3,
       "mise": 1.5,
       "analyse": "Tottenham a beaucoup de blessés : Simons, Odobert, Savio, Adarabioyo, Dubravka et Mudryk. Brighton vient de gagner 4-0 à Ipswich puis 4-0 à Fulham. Les prédictions consultées vont de 1-1 à 1-3. Brighton est à ~2.45 (+145) en victoire sèche. Cote double chance estimée.",
-      "statut": "en_attente",
+      "statut": "gagne",
       "fiche": {
         "score": "1-2",
         "scoresAlt": [
@@ -1376,7 +1376,8 @@
             "raison": "doublé contre Ipswich le 20/12, Brighton a marqué 8 buts en 2 matchs ; cote estimée, vérifie qu'il est titulaire"
           }
         ]
-      }
+      },
+      "resultat": "1-1"
     },
     {
       "id": "2026-12-29-hul-lee",
@@ -1390,7 +1391,7 @@
       "confiance": 3,
       "mise": 1,
       "analyse": "Hull défend en bloc : il a tenu Liverpool en échec 1-1 et a le gardien qui fait le plus d'arrêts du championnat. McBurnie est absent. Les prédictions disent 1-1 ou 0-0. Cote estimée.",
-      "statut": "en_attente",
+      "statut": "perdu",
       "fiche": {
         "score": "1-1",
         "scoresAlt": [
@@ -1413,7 +1414,8 @@
         "autres": [
           "Match nul (~3.30)"
         ]
-      }
+      },
+      "resultat": "0-5"
     },
     {
       "id": "2026-12-29-eve-mci",
@@ -1427,7 +1429,7 @@
       "confiance": 3,
       "mise": 1.5,
       "analyse": "Everton n'a gagné aucun de ses 7 derniers matchs de championnat et vient de perdre 0-2 à domicile contre Sunderland. City a gagné 2-1 à Newcastle, et seul Kovacic est absent. Prédictions : 0-2 ou 1-3. Cote DraftKings à -160.",
-      "statut": "en_attente",
+      "statut": "perdu",
       "fiche": {
         "score": "0-2",
         "scoresAlt": [
@@ -1459,7 +1461,8 @@
             "raison": "tireur numéro 1 de City ; Maresca a parlé de le faire souffler pendant les fêtes : joue-le seulement s'il est titulaire"
           }
         ]
-      }
+      },
+      "resultat": "0-0"
     },
     {
       "id": "2026-12-29-okc-mil",
@@ -1473,7 +1476,147 @@
       "confiance": 2,
       "mise": 1,
       "analyse": "OKC est favori de 12,5 points chez les bookmakers. Le modèle Dimers donne 57,5 % de chances que Milwaukee reste à moins de 12 points d'écart. Les gros écarts sont souvent trop gonflés en NBA.",
-      "statut": "en_attente"
+      "statut": "perdu",
+      "resultat": "Thunder 116-104 (écart 12)"
+    },
+    {
+      "id": "2026-12-30-mun-sun",
+      "date": "2026-12-30T20:30:00+01:00",
+      "sport": "foot",
+      "competition": "Premier League",
+      "match": "Manchester United – Sunderland",
+      "pari": "Victoire Manchester United",
+      "cote": 1.55,
+      "coteMini": 1.5,
+      "confiance": 2,
+      "mise": 1,
+      "analyse": "United vient de battre Forest 2-0. Sunderland a gagné 0-2 à Everton mais a beaucoup de blessés. Cote William Hill à 1.55 et un tipster voit 2-1. Mise réduite : United reste dernier et irrégulier.",
+      "statut": "en_attente",
+      "fiche": {
+        "score": "2-1",
+        "scoresAlt": [
+          "1-0",
+          "1-1"
+        ],
+        "buts": {
+          "attendus": "2,6",
+          "plus25": 52,
+          "btts": 52
+        },
+        "corners": {
+          "attendus": "10",
+          "info": "United devrait avoir le ballon à domicile."
+        },
+        "cartons": {
+          "attendus": "4",
+          "info": "Rien de particulier signalé."
+        },
+        "autres": [
+          "Les deux marquent (~1.80)"
+        ],
+        "joueurs": [
+          {
+            "nom": "Bruno Fernandes",
+            "equipe": "Manchester United",
+            "pari": "Buteur ou passeur décisif",
+            "cote": 1.9,
+            "raison": "doublé contre Arsenal le 20/12, tireur des penaltys et des coups de pied arrêtés ; cote estimée"
+          }
+        ]
+      }
+    },
+    {
+      "id": "2026-12-30-ips-che",
+      "date": "2026-12-30T21:15:00+01:00",
+      "sport": "foot",
+      "competition": "Premier League",
+      "match": "Ipswich – Chelsea",
+      "pari": "Plus de 2,5 buts",
+      "cote": 1.57,
+      "coteMini": 1.5,
+      "confiance": 3,
+      "mise": 1,
+      "analyse": "Ipswich a encaissé 11 buts et n'en a marqué qu'un sur ses 5 derniers matchs. Chelsea vient de gagner 1-3 à Coventry. La victoire de Chelsea à 1.57 ne vaut pas le coup (le modèle Dimers ne lui donne que 59 %) : je préfère les buts, conseillés à 1.57 par scores24.",
+      "statut": "en_attente",
+      "fiche": {
+        "score": "0-2",
+        "scoresAlt": [
+          "1-2",
+          "0-3"
+        ],
+        "buts": {
+          "attendus": "2,8",
+          "plus25": 58,
+          "btts": 45
+        },
+        "corners": {
+          "attendus": "10",
+          "info": "Chelsea domine en général les corners."
+        },
+        "cartons": {
+          "attendus": "4",
+          "info": "Rien de particulier signalé."
+        },
+        "autres": [
+          "Chelsea gagne (~1.57)"
+        ],
+        "joueurs": [
+          {
+            "nom": "João Pedro",
+            "equipe": "Chelsea",
+            "pari": "Buteur (à tout moment)",
+            "cote": 2.4,
+            "raison": "de retour d'une blessure à la cuisse, il était annoncé titulaire contre Coventry ; cote estimée, vérifie la compo"
+          }
+        ]
+      }
+    },
+    {
+      "id": "2026-12-30-avl-liv",
+      "date": "2026-12-30T21:15:00+01:00",
+      "sport": "foot",
+      "competition": "Premier League",
+      "match": "Aston Villa – Liverpool",
+      "pari": "Les deux équipes marquent : Oui",
+      "cote": 1.7,
+      "coteMini": 1.62,
+      "confiance": 3,
+      "mise": 1,
+      "analyse": "Le match le plus serré de la soirée : 38 % Villa, 26 % nul, 36 % Liverpool. Villa est invaincu depuis 12 matchs de championnat (dont 0-2 à Chelsea). Liverpool a fait 1-1 à Hull. Un site met « les deux marquent » en premier choix. Cote estimée.",
+      "statut": "en_attente",
+      "fiche": {
+        "score": "1-1",
+        "scoresAlt": [
+          "2-1",
+          "1-2"
+        ],
+        "buts": {
+          "attendus": "2,8",
+          "plus25": 55,
+          "btts": 60
+        },
+        "corners": {
+          "attendus": "10",
+          "info": "Match équilibré."
+        },
+        "cartons": {
+          "attendus": "4 à 5",
+          "info": "Gros match, intensité attendue."
+        },
+        "autres": [
+          "Villa ou nul (~1.75)",
+          "Plus de 2,5 buts (~1.80)"
+        ],
+        "joueurs": [
+          {
+            "nom": "Alysson",
+            "equipe": "Aston Villa",
+            "pari": "Buteur (à tout moment)",
+            "cote": 3.2,
+            "raison": "doublé à Chelsea le 21/12 ; cote estimée, vérifie qu'il est titulaire"
+          }
+        ]
+      }
     }
   ]
 }
