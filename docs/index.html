@@ -175,7 +175,7 @@ function card(p, bank){
 function fiche(f){
   if (!f) return "";
   const box = (titre, val, sous, full) => `<div${full?' class="full"':''}><span>${titre}</span><b>${esc(val)}</b>${sous?`<small>${esc(sous)}</small>`:""}</div>`;
-  let h = box("Score probable", f.score, f.scoresAlt ? "Sinon : " + f.scoresAlt.join(", ") : "");
+  let h = f.score ? box("Score probable", f.score, f.scoresAlt ? "Sinon : " + f.scoresAlt.join(", ") : "") : "";
   if (f.buts) h += box("Buts attendus", f.buts.attendus, `+2,5 buts : ${f.buts.plus25} % · Les 2 marquent : ${f.buts.btts} %`);
   if (f.corners) h += box("Corners attendus", f.corners.attendus, f.corners.info);
   if (f.cartons) h += box("Cartons attendus", f.cartons.attendus, f.cartons.info);

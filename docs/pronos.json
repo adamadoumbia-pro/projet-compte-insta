@@ -1,5 +1,5 @@
 {
-  "maj": "2026-12-30T10:30:00+01:00",
+  "maj": "2026-12-30T11:00:00+01:00",
   "note": "30/12 : 3 pronos de Premier League ce soir, puis NBA et NHL cette nuit (ajoutés après coup). Ne joue pas sous la 'cote mini'.",
   "pronos": [
     {
@@ -1630,7 +1630,18 @@
       "confiance": 3,
       "mise": 1,
       "analyse": "Boston est très favori (-12,5 points, -581). Le modèle Dimers donne 55,7 % de chances que Chicago reste à moins de 12 points : c'est son meilleur pari du jour. Cote standard -110.",
-      "statut": "en_attente"
+      "statut": "en_attente",
+      "fiche": {
+        "joueurs": [
+          {
+            "nom": "Jayson Tatum",
+            "equipe": "Celtics",
+            "pari": "Moins de 7,5 rebonds",
+            "cote": 1.77,
+            "raison": "Predictem : Boston devrait mener largement, donc Tatum pourrait jouer moins de minutes en fin de match"
+          }
+        ]
+      }
     },
     {
       "id": "2026-12-30-uta-nyk",
@@ -1644,7 +1655,32 @@
       "confiance": 3,
       "mise": 1,
       "analyse": "Le modèle Dimers donne 66 % à New York (projection 115-110) et voit une bonne affaire sur la victoire des Knicks. Cote estimée : ne joue pas en dessous de 1.45.",
-      "statut": "en_attente"
+      "statut": "en_attente",
+      "fiche": {
+        "joueurs": [
+          {
+            "nom": "Josh Hart",
+            "equipe": "Knicks",
+            "pari": "Plus de 9,5 points",
+            "cote": 2.3,
+            "raison": "meilleur pari joueur NBA du jour selon Dimers (8 % d'avantage pour son modèle) ; cote convertie d'un prix Kalshi à 43 centimes"
+          },
+          {
+            "nom": "Josh Hart",
+            "equipe": "Knicks",
+            "pari": "Plus de 7,5 rebonds",
+            "cote": 2.25,
+            "raison": "autre pari Dimers ; prix Kalshi à 44 centimes"
+          },
+          {
+            "nom": "Karl-Anthony Towns",
+            "equipe": "Knicks",
+            "pari": "Plus de 3,5 passes",
+            "cote": 1.88,
+            "raison": "conseillé par Dimers à -114"
+          }
+        ]
+      }
     },
     {
       "id": "2026-12-30-phx-phi",
@@ -1672,7 +1708,32 @@
       "confiance": 2,
       "mise": 0.5,
       "analyse": "Sportskeeda voit 5-2 pour Edmonton, et le gardien de Boston enchaîne un 3e match d'affilée. Mais le modèle Dimers ne donne que 53,5 % aux Oilers, sous la cote de -135 : petite mise seulement.",
-      "statut": "en_attente"
+      "statut": "en_attente",
+      "fiche": {
+        "joueurs": [
+          {
+            "nom": "Vasily Podkolzin",
+            "equipe": "Oilers",
+            "pari": "Buteur (à tout moment)",
+            "cote": 3.3,
+            "raison": "meilleur pari joueur NHL du jour selon Dimers : 35 % de chances de marquer pour son modèle, alors qu'une cote de 3.30 ne suppose que 30 % ; jusqu'à 3.85 chez DraftKings"
+          },
+          {
+            "nom": "Connor McDavid",
+            "equipe": "Oilers",
+            "pari": "Buteur (à tout moment)",
+            "cote": 2.25,
+            "raison": "a marqué lors de ses 6 derniers matchs et dans 8 de ses 10 derniers ; modèle Dimers à 44 %, ce qui correspond à peu près à la cote"
+          },
+          {
+            "nom": "Leon Draisaitl",
+            "equipe": "Oilers",
+            "pari": "Buteur (à tout moment)",
+            "cote": 1.87,
+            "raison": "32 buts en 41 matchs, co-meilleur buteur de la ligue ; mais à 1.87 le prix est un peu cher (modèle Dimers à 46 %)"
+          }
+        ]
+      }
     },
     {
       "id": "2026-12-30-van-sea",
