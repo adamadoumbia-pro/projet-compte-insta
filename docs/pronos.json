@@ -1,6 +1,6 @@
 {
-  "maj": "2026-12-30T11:00:00+01:00",
-  "note": "30/12 : 3 pronos de Premier League ce soir, puis NBA et NHL cette nuit (ajoutés après coup). Ne joue pas sous la 'cote mini'.",
+  "maj": "2026-12-31T08:15:00+01:00",
+  "note": "31/12 : pas de foot (pause de fin d'année). NBA en fin d'après-midi et en soirée, NHL avec le Winter Classic à minuit. Knicks–Jazz d'hier : score introuvable, prono laissé en attente. Bonne année !",
   "pronos": [
     {
       "id": "2026-12-20-bri-ips",
@@ -1491,7 +1491,7 @@
       "confiance": 2,
       "mise": 1,
       "analyse": "United vient de battre Forest 2-0. Sunderland a gagné 0-2 à Everton mais a beaucoup de blessés. Cote William Hill à 1.55 et un tipster voit 2-1. Mise réduite : United reste dernier et irrégulier.",
-      "statut": "en_attente",
+      "statut": "gagne",
       "fiche": {
         "score": "2-1",
         "scoresAlt": [
@@ -1523,7 +1523,8 @@
             "raison": "doublé contre Arsenal le 20/12, tireur des penaltys et des coups de pied arrêtés ; cote estimée"
           }
         ]
-      }
+      },
+      "resultat": "2-0"
     },
     {
       "id": "2026-12-30-ips-che",
@@ -1537,7 +1538,7 @@
       "confiance": 3,
       "mise": 1,
       "analyse": "Ipswich a encaissé 11 buts et n'en a marqué qu'un sur ses 5 derniers matchs. Chelsea vient de gagner 1-3 à Coventry. La victoire de Chelsea à 1.57 ne vaut pas le coup (le modèle Dimers ne lui donne que 59 %) : je préfère les buts, conseillés à 1.57 par scores24.",
-      "statut": "en_attente",
+      "statut": "gagne",
       "fiche": {
         "score": "0-2",
         "scoresAlt": [
@@ -1569,7 +1570,8 @@
             "raison": "de retour d'une blessure à la cuisse, il était annoncé titulaire contre Coventry ; cote estimée, vérifie la compo"
           }
         ]
-      }
+      },
+      "resultat": "0-4"
     },
     {
       "id": "2026-12-30-avl-liv",
@@ -1583,7 +1585,7 @@
       "confiance": 3,
       "mise": 1,
       "analyse": "Le match le plus serré de la soirée : 38 % Villa, 26 % nul, 36 % Liverpool. Villa est invaincu depuis 12 matchs de championnat (dont 0-2 à Chelsea). Liverpool a fait 1-1 à Hull. Un site met « les deux marquent » en premier choix. Cote estimée.",
-      "statut": "en_attente",
+      "statut": "gagne",
       "fiche": {
         "score": "1-1",
         "scoresAlt": [
@@ -1616,7 +1618,8 @@
             "raison": "doublé à Chelsea le 21/12 ; cote estimée, vérifie qu'il est titulaire"
           }
         ]
-      }
+      },
+      "resultat": "2-5"
     },
     {
       "id": "2026-12-30-chi-bos",
@@ -1630,7 +1633,7 @@
       "confiance": 3,
       "mise": 1,
       "analyse": "Boston est très favori (-12,5 points, -581). Le modèle Dimers donne 55,7 % de chances que Chicago reste à moins de 12 points : c'est son meilleur pari du jour. Cote standard -110.",
-      "statut": "en_attente",
+      "statut": "perdu",
       "fiche": {
         "joueurs": [
           {
@@ -1641,7 +1644,8 @@
             "raison": "Predictem : Boston devrait mener largement, donc Tatum pourrait jouer moins de minutes en fin de match"
           }
         ]
-      }
+      },
+      "resultat": "Celtics 115-100 (écart 15)"
     },
     {
       "id": "2026-12-30-uta-nyk",
@@ -1694,7 +1698,8 @@
       "confiance": 2,
       "mise": 1,
       "analyse": "Le modèle Dimers donne 62 % à Phoenix (projection 111-108) et voit une bonne affaire sur la victoire des Suns. Cote estimée. Vérifie si Embiid joue : il était absent le 21/12.",
-      "statut": "en_attente"
+      "statut": "gagne",
+      "resultat": "Suns 123-117"
     },
     {
       "id": "2026-12-30-bos-edm",
@@ -1708,7 +1713,7 @@
       "confiance": 2,
       "mise": 0.5,
       "analyse": "Sportskeeda voit 5-2 pour Edmonton, et le gardien de Boston enchaîne un 3e match d'affilée. Mais le modèle Dimers ne donne que 53,5 % aux Oilers, sous la cote de -135 : petite mise seulement.",
-      "statut": "en_attente",
+      "statut": "gagne",
       "fiche": {
         "joueurs": [
           {
@@ -1733,7 +1738,8 @@
             "raison": "32 buts en 41 matchs, co-meilleur buteur de la ligue ; mais à 1.87 le prix est un peu cher (modèle Dimers à 46 %)"
           }
         ]
-      }
+      },
+      "resultat": "Oilers 4-1 (but de Podkolzin ✓, McDavid 2 passes, Draisaitl 1 passe)"
     },
     {
       "id": "2026-12-30-van-sea",
@@ -1747,6 +1753,99 @@
       "confiance": 2,
       "mise": 1,
       "analyse": "Seattle joue son 2e match en deux soirs. Projection Last Word on Sports : 4-3 pour Vancouver. Cotes très proches (-108 contre -112).",
+      "statut": "gagne",
+      "resultat": "Canucks 3-1"
+    },
+    {
+      "id": "2026-12-31-sas-cha",
+      "date": "2026-12-31T19:00:00+01:00",
+      "sport": "nba",
+      "competition": "NBA",
+      "match": "Spurs – Hornets",
+      "pari": "Hornets +8,5 (handicap)",
+      "cote": 1.95,
+      "coteMini": 1.87,
+      "confiance": 3,
+      "mise": 1,
+      "analyse": "Les Spurs sont favoris de 8,5 points dans un match à peu de points (total 208,5). Charlotte a gagné 7 de ses 8 derniers matchs (dont 111-107 contre Atlanta). Yahoo Sports et Pick Dawgz prennent Charlotte avec les points.",
+      "statut": "en_attente"
+    },
+    {
+      "id": "2026-12-31-atl-mil",
+      "date": "2026-12-31T21:00:00+01:00",
+      "sport": "nba",
+      "competition": "NBA",
+      "match": "Hawks – Bucks",
+      "pari": "Hawks -9,5 (handicap)",
+      "cote": 1.91,
+      "coteMini": 1.83,
+      "confiance": 3,
+      "mise": 1,
+      "analyse": "Milwaukee a perdu ses 11 derniers matchs (bilan 5-29), sans Turner ni Kuzma. Modèle Dimers à 77,5 % pour Atlanta. Yahoo Sports prend Atlanta -9,5.",
+      "statut": "en_attente"
+    },
+    {
+      "id": "2026-12-31-cle-lac",
+      "date": "2026-12-31T21:00:00+01:00",
+      "sport": "nba",
+      "competition": "NBA",
+      "match": "Cavaliers – Clippers",
+      "pari": "Clippers +11,5 (handicap)",
+      "cote": 1.91,
+      "coteMini": 1.83,
+      "confiance": 2,
+      "mise": 0.5,
+      "analyse": "Cleveland est favori de 11,5 points. Dimers voit 5,4 % d'avantage pour son modèle sur les Clippers avec les points. Petite mise : les Clippers ont pris 38 points d'écart à Denver le 21/12.",
+      "statut": "en_attente",
+      "fiche": {
+        "joueurs": [
+          {
+            "nom": "James Harden",
+            "equipe": "Clippers",
+            "pari": "Plus de 6,5 passes",
+            "cote": 1.71,
+            "raison": "conseillé par Action Network / Yahoo Sports ; c'est le meneur des Clippers, et il passera davantage si l'équipe est menée et doit revenir"
+          }
+        ]
+      }
+    },
+    {
+      "id": "2026-12-31-ott-pit",
+      "date": "2026-12-31T20:00:00+01:00",
+      "sport": "nhl",
+      "competition": "NHL",
+      "match": "Senators – Penguins",
+      "pari": "Victoire Senators (prolongation incluse)",
+      "cote": 1.51,
+      "coteMini": 1.51,
+      "confiance": 2,
+      "mise": 0,
+      "analyse": "Pas de mise : Ottawa (24-11-5) reçoit Pittsburgh, qui a perdu ses 3 derniers matchs. Mais une cote de 1.51 suppose 66 %, alors que les modèles disent 57 % : le prix est trop bas. Il reste un pari joueur ci-dessous, à très petite mise.",
+      "statut": "en_attente",
+      "fiche": {
+        "joueurs": [
+          {
+            "nom": "Atley Calvert",
+            "equipe": "Penguins",
+            "pari": "Buteur (à tout moment)",
+            "cote": 10.0,
+            "raison": "meilleur pari joueur NHL du jour selon Dimers : 21 % de chances de marquer pour son modèle, alors qu'une cote de 10 ne suppose que 10 % ; très risqué, 0,25 % de bankroll au maximum"
+          }
+        ]
+      }
+    },
+    {
+      "id": "2026-12-31-uta-col",
+      "date": "2027-01-01T00:00:00+01:00",
+      "sport": "nhl",
+      "competition": "NHL",
+      "match": "Mammoth – Avalanche (Winter Classic)",
+      "pari": "Victoire Avalanche (prolongation incluse)",
+      "cote": 1.79,
+      "coteMini": 1.72,
+      "confiance": 3,
+      "mise": 1,
+      "analyse": "Match en plein air (Winter Classic). Un modèle donne 61,7 % à Colorado, alors qu'une cote de 1.79 n'en suppose que 56 %. Projection : 4-3 pour Colorado. Gardiens annoncés : Nabokov (COL) et Vejmelka (UTA).",
       "statut": "en_attente"
     }
   ]
