@@ -1,6 +1,6 @@
 {
-  "maj": "2026-12-31T08:15:00+01:00",
-  "note": "31/12 : pas de foot (pause de fin d'année). NBA en fin d'après-midi et en soirée, NHL avec le Winter Classic à minuit. Knicks–Jazz d'hier : score introuvable, prono laissé en attente. Bonne année !",
+  "maj": "2027-01-01T08:15:00+01:00",
+  "note": "1er janvier : Leeds–Everton à 21h, NBA en soirée et cette nuit. Pas de prono NHL : aucune analyse fiable trouvée. En attente faute de score trouvé : Knicks–Jazz (30/12) et Senators–Penguins (mise 0). Bonne année !",
   "pronos": [
     {
       "id": "2026-12-20-bri-ips",
@@ -1768,7 +1768,8 @@
       "confiance": 3,
       "mise": 1,
       "analyse": "Les Spurs sont favoris de 8,5 points dans un match à peu de points (total 208,5). Charlotte a gagné 7 de ses 8 derniers matchs (dont 111-107 contre Atlanta). Yahoo Sports et Pick Dawgz prennent Charlotte avec les points.",
-      "statut": "en_attente"
+      "statut": "perdu",
+      "resultat": "Spurs 115-93 (écart 22)"
     },
     {
       "id": "2026-12-31-atl-mil",
@@ -1782,7 +1783,8 @@
       "confiance": 3,
       "mise": 1,
       "analyse": "Milwaukee a perdu ses 11 derniers matchs (bilan 5-29), sans Turner ni Kuzma. Modèle Dimers à 77,5 % pour Atlanta. Yahoo Sports prend Atlanta -9,5.",
-      "statut": "en_attente"
+      "statut": "gagne",
+      "resultat": "Hawks 128-111 (écart 17)"
     },
     {
       "id": "2026-12-31-cle-lac",
@@ -1796,7 +1798,7 @@
       "confiance": 2,
       "mise": 0.5,
       "analyse": "Cleveland est favori de 11,5 points. Dimers voit 5,4 % d'avantage pour son modèle sur les Clippers avec les points. Petite mise : les Clippers ont pris 38 points d'écart à Denver le 21/12.",
-      "statut": "en_attente",
+      "statut": "perdu",
       "fiche": {
         "joueurs": [
           {
@@ -1807,7 +1809,8 @@
             "raison": "conseillé par Action Network / Yahoo Sports ; c'est le meneur des Clippers, et il passera davantage si l'équipe est menée et doit revenir"
           }
         ]
-      }
+      },
+      "resultat": "Cavaliers 135-123 (écart 12)"
     },
     {
       "id": "2026-12-31-ott-pit",
@@ -1846,6 +1849,73 @@
       "confiance": 3,
       "mise": 1,
       "analyse": "Match en plein air (Winter Classic). Un modèle donne 61,7 % à Colorado, alors qu'une cote de 1.79 n'en suppose que 56 %. Projection : 4-3 pour Colorado. Gardiens annoncés : Nabokov (COL) et Vejmelka (UTA).",
+      "statut": "perdu",
+      "resultat": "Mammoth 2-1"
+    },
+    {
+      "id": "2027-01-01-lee-eve",
+      "date": "2027-01-01T21:00:00+01:00",
+      "sport": "foot",
+      "competition": "Premier League",
+      "match": "Leeds – Everton",
+      "pari": "Moins de 2,5 buts",
+      "cote": 1.75,
+      "coteMini": 1.65,
+      "confiance": 3,
+      "mise": 1,
+      "analyse": "Everton n'a marqué que 7 buts en 9 matchs à l'extérieur et vient de faire 0-2 puis 0-0 à domicile. Les prédictions disent 1-0 ou 2-0 pour Leeds. La victoire de Leeds à 1.75 ne vaut pas le coup : le modèle Dimers ne lui donne que 49 %. Leeds est privé de Joseph et Aaronson. Cote estimée (ligne à 2,5 buts).",
+      "statut": "en_attente",
+      "fiche": {
+        "score": "1-0",
+        "scoresAlt": [
+          "2-0",
+          "1-1"
+        ],
+        "buts": {
+          "attendus": "2,2",
+          "plus25": 42,
+          "btts": 45
+        },
+        "corners": {
+          "attendus": "10",
+          "info": "Leeds à domicile devrait pousser davantage."
+        },
+        "cartons": {
+          "attendus": "4",
+          "info": "Rien de particulier signalé."
+        },
+        "autres": [
+          "Leeds ou nul (~1.25)",
+          "Everton ne marque pas (~2.40)"
+        ]
+      }
+    },
+    {
+      "id": "2027-01-01-was-sas",
+      "date": "2027-01-01T23:00:00+01:00",
+      "sport": "nba",
+      "competition": "NBA",
+      "match": "Wizards – Spurs",
+      "pari": "Wizards +12,5 (handicap)",
+      "cote": 1.96,
+      "coteMini": 1.87,
+      "confiance": 2,
+      "mise": 1,
+      "analyse": "Le modèle Dimers voit 6,2 % d'avantage sur Washington avec les points (prix Polymarket à 51 centimes). Les Wizards ont battu Portland 123-113 le 26/12. Heure donnée par une seule source (17h heure de New York).",
+      "statut": "en_attente"
+    },
+    {
+      "id": "2027-01-01-hou-dal",
+      "date": "2027-01-02T02:30:00+01:00",
+      "sport": "nba",
+      "competition": "NBA",
+      "match": "Rockets – Mavericks",
+      "pari": "Mavericks +14,5 (handicap)",
+      "cote": 2.0,
+      "coteMini": 1.9,
+      "confiance": 3,
+      "mise": 1,
+      "analyse": "Meilleur pari NBA du jour selon Dimers : 58 % de chances pour Dallas avec les points (8 % d'avantage). Les Mavs ont Cooper Flagg (41 points contre Phoenix le 26/12). Heure donnée par une seule source.",
       "statut": "en_attente"
     }
   ]
