@@ -1,6 +1,6 @@
 {
-  "maj": "2027-01-01T08:15:00+01:00",
-  "note": "1er janvier : Leeds–Everton à 21h, NBA en soirée et cette nuit. Pas de prono NHL : aucune analyse fiable trouvée. En attente faute de score trouvé : Knicks–Jazz (30/12) et Senators–Penguins (mise 0). Bonne année !",
+  "maj": "2027-01-02T08:15:00+01:00",
+  "note": "2/01 : heures de Premier League à vérifier (16h par défaut). Bundesliga en pause d'hiver, Liga et Serie A reprennent le 3/01. En attente faute de score trouvé : Wizards–Spurs, Rockets–Mavs, Senators–Penguins.",
   "pronos": [
     {
       "id": "2026-12-20-bri-ips",
@@ -1659,7 +1659,7 @@
       "confiance": 3,
       "mise": 1,
       "analyse": "Le modèle Dimers donne 66 % à New York (projection 115-110) et voit une bonne affaire sur la victoire des Knicks. Cote estimée : ne joue pas en dessous de 1.45.",
-      "statut": "en_attente",
+      "statut": "gagne",
       "fiche": {
         "joueurs": [
           {
@@ -1684,7 +1684,8 @@
             "raison": "conseillé par Dimers à -114"
           }
         ]
-      }
+      },
+      "resultat": "Knicks 115-111"
     },
     {
       "id": "2026-12-30-phx-phi",
@@ -1864,7 +1865,7 @@
       "confiance": 3,
       "mise": 1,
       "analyse": "Everton n'a marqué que 7 buts en 9 matchs à l'extérieur et vient de faire 0-2 puis 0-0 à domicile. Les prédictions disent 1-0 ou 2-0 pour Leeds. La victoire de Leeds à 1.75 ne vaut pas le coup : le modèle Dimers ne lui donne que 49 %. Leeds est privé de Joseph et Aaronson. Cote estimée (ligne à 2,5 buts).",
-      "statut": "en_attente",
+      "statut": "perdu",
       "fiche": {
         "score": "1-0",
         "scoresAlt": [
@@ -1888,7 +1889,8 @@
           "Leeds ou nul (~1.25)",
           "Everton ne marque pas (~2.40)"
         ]
-      }
+      },
+      "resultat": "3-1"
     },
     {
       "id": "2027-01-01-was-sas",
@@ -1917,6 +1919,147 @@
       "mise": 1,
       "analyse": "Meilleur pari NBA du jour selon Dimers : 58 % de chances pour Dallas avec les points (8 % d'avantage). Les Mavs ont Cooper Flagg (41 points contre Phoenix le 26/12). Heure donnée par une seule source.",
       "statut": "en_attente"
+    },
+    {
+      "id": "2027-01-02-ars-ips",
+      "date": "2027-01-02T16:00:00+01:00",
+      "sport": "foot",
+      "competition": "Premier League",
+      "match": "Arsenal – Ipswich",
+      "pari": "Arsenal gagne sans encaisser de but",
+      "cote": 1.83,
+      "coteMini": 1.72,
+      "confiance": 3,
+      "mise": 1,
+      "analyse": "Ipswich n'a marqué qu'un but sur ses 5 derniers matchs (avant le 0-4 contre Chelsea) et en a encaissé 15. Arsenal est leader avec 6 points d'avance. Squawka voit 5-0 et conseille ce pari à 5/6. Heure à vérifier : 16h par défaut, aucune source n'a confirmé l'horaire.",
+      "statut": "en_attente",
+      "fiche": {
+        "score": "3-0",
+        "scoresAlt": [
+          "2-0",
+          "4-0"
+        ],
+        "buts": {
+          "attendus": "3,2",
+          "plus25": 72,
+          "btts": 30
+        },
+        "corners": {
+          "attendus": "11 à 12",
+          "info": "Arsenal devrait dominer largement les corners."
+        },
+        "cartons": {
+          "attendus": "3",
+          "info": "Match à sens unique attendu."
+        },
+        "autres": [
+          "Plus de 3,5 buts (2.05)",
+          "Arsenal gagne (~1.20)"
+        ]
+      }
+    },
+    {
+      "id": "2027-01-02-bri-mun",
+      "date": "2027-01-02T16:00:00+01:00",
+      "sport": "foot",
+      "competition": "Premier League",
+      "match": "Brighton – Manchester United",
+      "pari": "Plus de 2,5 buts",
+      "cote": 1.75,
+      "coteMini": 1.65,
+      "confiance": 3,
+      "mise": 1,
+      "analyse": "Dimers donne 63 % de chances à plus de 2,5 buts, alors qu'une cote de 1.75 n'en suppose que 57 %. Brighton est en forme (deux 4-0 puis 1-1 à Tottenham), United a gagné ses 2 derniers matchs 2-0. La victoire de Brighton à 1.80 ne vaut pas le coup : 51 % selon Dimers. Heure à vérifier. Cote estimée.",
+      "statut": "en_attente",
+      "fiche": {
+        "score": "2-1",
+        "scoresAlt": [
+          "3-1",
+          "1-1"
+        ],
+        "buts": {
+          "attendus": "2,9",
+          "plus25": 63,
+          "btts": 58
+        },
+        "corners": {
+          "attendus": "10",
+          "info": "Brighton garde le ballon à domicile."
+        },
+        "cartons": {
+          "attendus": "4",
+          "info": "Rien de particulier signalé."
+        },
+        "autres": [
+          "Les deux marquent (~1.70)"
+        ],
+        "joueurs": [
+          {
+            "nom": "Diego Gómez",
+            "equipe": "Brighton",
+            "pari": "Buteur (à tout moment)",
+            "cote": 3.5,
+            "raison": "doublé contre Ipswich le 20/12 ; cote estimée, vérifie qu'il est titulaire"
+          },
+          {
+            "nom": "Marcus Rashford",
+            "equipe": "Manchester United",
+            "pari": "Buteur (à tout moment)",
+            "cote": 3.4,
+            "raison": "buteur contre Sunderland le 30/12 ; cote estimée"
+          }
+        ]
+      }
+    },
+    {
+      "id": "2027-01-02-cha-cle",
+      "date": "2027-01-02T19:00:00+01:00",
+      "sport": "nba",
+      "competition": "NBA",
+      "match": "Hornets – Cavaliers",
+      "pari": "Victoire Hornets",
+      "cote": 2.17,
+      "coteMini": 2.05,
+      "confiance": 2,
+      "mise": 0.5,
+      "analyse": "Cleveland n'est favori que de 2,5 points. Le modèle iHeart voit Charlotte gagner 113-110 (cote +117). Petite mise : Charlotte vient de perdre de 22 points à San Antonio.",
+      "statut": "en_attente",
+      "fiche": {
+        "joueurs": [
+          {
+            "nom": "Donovan Mitchell",
+            "equipe": "Cavaliers",
+            "pari": "Plus de 5,5 passes",
+            "cote": 2.75,
+            "raison": "meilleur pari joueur NBA du jour selon Dimers (9 % d'avantage) ; prix Kalshi à 36 centimes ; il a marqué 42 points contre les Clippers le 31/12"
+          }
+        ]
+      }
+    },
+    {
+      "id": "2027-01-02-det-edm",
+      "date": "2027-01-02T21:30:00+01:00",
+      "sport": "nhl",
+      "competition": "NHL",
+      "match": "Red Wings – Oilers",
+      "pari": "Victoire Oilers (prolongation incluse)",
+      "cote": 1.7,
+      "coteMini": 1.7,
+      "confiance": 2,
+      "mise": 0,
+      "analyse": "Pas de mise : le marché Kalshi ne donne que 55 % aux Oilers, alors qu'une cote de 1.70 suppose 59 %. Un modèle voit même un match à pile ou face. Il reste un pari joueur ci-dessous.",
+      "statut": "en_attente",
+      "fiche": {
+        "joueurs": [
+          {
+            "nom": "Vasily Podkolzin",
+            "equipe": "Oilers",
+            "pari": "Buteur (à tout moment)",
+            "cote": 3.3,
+            "raison": "meilleur pari joueur NHL du jour selon Dimers (9 % d'avantage) ; il a marqué à Boston le 30/12 ; cote estimée"
+          }
+        ]
+      }
     }
   ]
 }
